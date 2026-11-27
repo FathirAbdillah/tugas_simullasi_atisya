@@ -1,0 +1,2337 @@
+<!DOCTYPE html>
+<html lang="id"><head><script data-bard-client-injected="true">(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6IjExNjRiNzdiNDMzZDdhMDAyMWI4NjE4YjhjYTU3ZTMyZGI5MWUxMTMiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIxMzM2MzYyMjMyNTc3NTMzMzMwMiIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzc0MDJhZjA5Y2M2YmEzMmZfYmlydGhkYXlfcGFyYWRveF9sYWIuaHRtbC0xNTUifSwiZXhwIjoxNzk1NzIwMzMzLCJpYXQiOjE3OTU3MTY3MzMsImFsZyI6IlJTMjU2In0.deQ0AQ6YAc5yBEtZ2-_ivEEP2XYe569u_Ft9ZBlt7NFADiASrtY0E_zIerYLmJ8EiWPv1ycPQf3hUKA7qVU3DHt6ETjAPT5yz4dLxdxxMOi435EsQyHzjyG9spWIj0xD0Nzhq42O2Z1psHqyAkjJvKsDLexv-h6u-7AOGS5RB7b-bapB0FLkcMC2CSgELS9RBcCk-8MR6GJwOaMMvd_YZ-t_bEHEi-nG5E1VIZsrxPCAHenO6WTe85-pYIXpBB-iBzO5YtsH9y6QWnWQeVpNd39DCJcmiRUeDQcHwMNdjL1ab1Cbcn2K83fV5IJw-tGGYMHOfbLisMXGDgPuJ3vuqA","c_7402af09cc6ba32f_birthday_paradox_lab.html-155")</script><script data-bard-client-injected="true">
+  document.addEventListener('input', (event) => {
+    if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
+      const clonedDoc = document.cloneNode(true);
+      const injectedScripts = clonedDoc.querySelectorAll('[data-bard-client-injected="true"]');
+      injectedScripts.forEach(el => el.remove());
+      window.parent.postMessage({
+        type: 'inlineEdit',
+        html: '<!DOCTYPE html>\n' + clonedDoc.documentElement.outerHTML
+      }, '*');
+    }
+  });
+</script><script data-bard-client-injected="true">(function(){'use strict';window.addEventListener("message",a=>{a.data&&a.data.type==="SUPPLEMENTAL_DATA_UPDATE"&&window.dispatchEvent(new CustomEvent("supplementaldataupdate",{detail:a.data.data}))});}).call(this);
+</script><script data-bard-client-injected="true">(function(){'use strict';var k=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function m(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var q=m(this);
+function r(a,b){if(b)a:{var d=q;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&k(d,a,{configurable:!0,writable:!0,value:b})}}function t(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function u(a){return t(a())}
+r("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});r("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function v(a,b){var d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);var c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var aa=(()=>{var a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){var b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let y=null;function z(a={}){return y?y:a.u?y=a.u:y=w(window.getComputedStyle(document.documentElement))}function A(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function B(a,b={}){var d;if(!(d=b.width)){d=A(a,"border-left-width");var c=A(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=A(a,"border-top-width"),c=A(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function C(a){return new Promise((b,d)=>{var c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function ba(a){return u(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function ca(a,b,d){return u(function*(){var c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return ba(c)})}
+var D=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||D(a,b)};function da(a,b){return z(b).map(d=>{var c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function E(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=aa();try{b.className=`${b.className} ${f}`}catch(h){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=da(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function F(a){return a.search(/^(data:)/)!==-1}function G(a,b,d){return u(function*(){var c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);var e=yield c.blob();return new Promise((f,g)=>{var h=new FileReader;h.onerror=g;h.onloadend=()=>{try{f(d({v:c,result:h.result}))}catch(l){g(l)}};h.readAsDataURL(e)})})}const H={};function ea(a,b,d){var c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function I(a,b,d){return u(function*(){var c=ea(a,b,d.F);if(H[c]!=null)return H[c];d.B&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());try{let f=yield G(a,d.l,({v:g,result:h})=>{b||(b=g.headers.get("Content-Type")||"");return h.split(/,/)[1]});var e=`data:${b};base64,${f}`}catch(f){e=d.o||""}return H[c]=e})};const J={R:"application/font-woff",S:"application/font-woff",O:"application/font-truetype",C:"application/vnd.ms-fontobject",J:"image/png",H:"image/jpeg",G:"image/jpeg",D:"image/gif",N:"image/tiff",M:"image/svg+xml",P:"image/webp"};function K(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function fa(a){return u(function*(){var b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):C(b)})}function ha(a,b){return u(function*(){if(a.currentSrc){var d=document.createElement("canvas");let c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return C(d)}d=a.poster;d=yield I(d,J[K(d).toLowerCase()]||"",b);return C(d)})}
+function ia(a,b){return u(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield L(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ja(a,b){return u(function*(){return D(a,HTMLCanvasElement)?fa(a):D(a,HTMLVideoElement)?ha(a,b):D(a,HTMLIFrameElement)?ia(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function ka(a,b,d){return u(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;var c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(D(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||D(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>L(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function la(a,b,d){var c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):z(d).forEach(f=>{var g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);D(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function ma(a,b){D(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function na(a,b){return u(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){let g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield L(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function L(a,b,d){return u(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ja(c,b)).then(c=>ka(a,c,b)).then(c=>{D(c,Element)&&(la(a,c,b),E(a,c,":before",b),E(a,c,":after",b),D(a,HTMLTextAreaElement)&&(c.textContent=a.value),D(a,HTMLInputElement)&&c.setAttribute("value",a.value),ma(a,c));return c}).then(c=>na(c,b)):null})};const M=/url\((['"]?)([^'"]+?)\1\)/g,oa=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,pa=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function qa(a){var b=[];a.replace(M,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!F(d))}
+function ra(a,b,d,c){return u(function*(){try{let e=d?(new URL(b,d||void 0)).toString():b,f;f=yield I(e,J[K(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function sa(a,{K:b}){return b?a.replace(pa,d=>{for(;;){let [c,,e]=oa.exec(d)||[];if(!e)return"";if(e===b)return`src: ${c};`}}):a}
+function N(a,b,d){return u(function*(){if(a.search(M)===-1)return a;var c=sa(a,d);return qa(c).reduce((e,f)=>e.then(g=>ra(g,f,b,d)),Promise.resolve(c))})};function O(a,b,d){return u(function*(){var c,e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield N(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function ta(a,b){return u(function*(){(yield O("background",a,b))||(yield O("background-image",a,b));(yield O("mask",a,b))||(yield O("-webkit-mask",a,b))||(yield O("mask-image",a,b))||(yield O("-webkit-mask-image",a,b))})}
+function ua(a,b){return u(function*(){var d=D(a,HTMLImageElement);if(d&&!F(a.src)||D(a,SVGImageElement)&&!F(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield I(c,J[K(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.h?(...h)=>{try{f(b.h(...h))}catch(l){g(l)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function va(a,b){return u(function*(){var d=w(a.childNodes).map(c=>P(c,b));yield Promise.all(d).then(()=>a)})}function P(a,b){return u(function*(){D(a,Element)&&(yield ta(a,b),yield ua(a,b),yield va(a,b))})};const Q={};function R(a){return u(function*(){var b=Q[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return Q[a]=b})}function S(a,b){return u(function*(){var d=a.cssText,c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>u(function*(){var g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return G(g,b.l,({result:h})=>{d=d.replace(f,`url(${h})`);return[f,h]})}));return Promise.all(e).then(()=>d)})}
+function T(a){if(a==null)return[];var b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function wa(a,b){return u(function*(){var d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let h=g+1;f=R(f.href).then(l=>S(l,b)).then(l=>T(l).forEach(p=>{try{e.insertRule(p,p.startsWith("@import")?h+=1:e.cssRules.length)}catch(x){}})).catch(()=>{});c.push(f)}})}catch(f){let g=a.find(h=>h.href==null)||document.styleSheets[0];e.href!=null&&c.push(R(e.href).then(h=>S(h,b)).then(h=>T(h).forEach(l=>{g.insertRule(l,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function xa(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(M)!==-1)}function ya(a,b){return u(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=yield wa(w(a.ownerDocument.styleSheets),b);return xa(d)})}
+function za(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}var d=new Set;b(a);return d}function Aa(a,b){return u(function*(){var d=yield ya(a,b),c=za(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>N(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function Ba(a,b){return u(function*(){var d=b.m!=null?b.m:b.A?null:yield Aa(a,b);if(d){let c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function Ca(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield L(a,b,!0);yield Ba(e,b);yield P(e,b);v(e,b);return yield ca(e,d,c)})}
+function Da(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield Ca(a,b);e=yield C(e);var f=document.createElement("canvas"),g=f.getContext("2d"),h=b.I||window.devicePixelRatio||1,l=b.j||d,p=b.i||c;f.width=l*h;f.height=p*h;!b.L&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384));
+f.style.width=`${l}`;f.style.height=`${p}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function Ea(a,b={}){return u(function*(){return(yield Da(a,b)).toDataURL()})};const Fa=["gemini.google.com","corp.google.com","proxy.googlers.com"];function V(a){a=Number(a.replace(/px$/,""));return Number.isFinite(a)?a:0}function W(){return document.body.querySelectorAll('[class*="animate"]').length>0}function X(a,b){var d=document.createElement("canvas");d.width=a;d.height=b;return d.toDataURL("image/png")}const Y=X(1,1);
+function Z(a,b){return u(function*(){var d=Math.max(b?b.width:a.offsetWidth,1),c=Math.max(b?b.height:a.offsetHeight,1),e=HTMLCanvasElement.prototype.toDataURL;b&&(HTMLCanvasElement.prototype.toDataURL=function(f,g){var h;if(h=this.isConnected&&a.contains(this)){{let n=this.getBoundingClientRect();if(n.width===0||n.height===0)h=!1;else if(window.getComputedStyle(this).position==="fixed")h=n.bottom>0&&n.top<b.height&&n.right>0&&n.left<b.width;else{h=a.getBoundingClientRect();var l=n.top-h.top,p=n.left-
+h.left,x=n.right-h.left;h=n.bottom-h.top>b.scrollTop&&l<b.scrollTop+b.height&&x>b.scrollLeft&&p<b.scrollLeft+b.width}}h=!h}return h?"data:,":e.call(this,f,g)});try{let f=window.getComputedStyle(a),g=b?`${V(f.marginTop)-b.scrollTop}px`:void 0,h=b?`${V(f.marginLeft)-b.scrollLeft}px`:void 0,l=`${Math.max(a.offsetWidth,d)}px`,p,x=`${Math.max(a.offsetHeight,c+((p=b==null?void 0:b.scrollTop)!=null?p:0))}px`;return yield Ea(a,Object.assign({},{width:d,height:c,j:d,i:c},b?{style:{width:l,height:x,marginTop:g,
+marginLeft:h,marginBlockStart:g,marginInlineStart:h}}:{},{A:!0,filter:n=>{if(n.tagName==="IMG"){let U=n.getAttribute("src");if(!U||U.trim()===""||n.style.display==="none")return!1}return!0},o:Y,h:()=>Y}))}catch(f){return X(d,c)}finally{HTMLCanvasElement.prototype.toDataURL=e}})}
+function Ga(){return u(function*(){var a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ha(a){return u(function*(){var b={width:window.innerWidth||document.documentElement.clientWidth||document.body.offsetWidth,height:window.innerHeight||document.documentElement.clientHeight||document.body.offsetHeight,scrollTop:window.scrollY||document.documentElement.scrollTop||document.body.scrollTop||0,scrollLeft:window.scrollX||document.documentElement.scrollLeft||document.body.scrollLeft||0},d=document.body;if(W()){let c=yield Ga();d=c;document.body.appendChild(c)}b=yield Z(d,b);W()&&
+document.body.removeChild(d);window.parent.postMessage({type:"SEND_SCREENSHOT",image:b,topOffset:0},a.origin)})}function Ia(a){return u(function*(){var b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}window.addEventListener("message",a=>u(function*(){if(Fa.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ha(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ia(a)))}}));
+})();</script><script data-bard-client-injected="true">(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script data-bard-client-injected="true">
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script ws-interception-config="{&quot;parentOrigin&quot;:&quot;https://gemini.google.com&quot;,&quot;proxiedDomains&quot;:[]}" data-bard-client-injected="true">(function(){'use strict';var u=typeof Object.defineProperties=="function"?Object.defineProperty:function(b,d,e){if(b==Array.prototype||b==Object.prototype)return b;b[d]=e.value;return b};function v(b){b=["object"==typeof globalThis&&globalThis,b,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var d=0;d<b.length;++d){var e=b[d];if(e&&e.Math==Math)return e}throw Error("Cannot find global object");}var w=v(this);
+function y(b,d){if(d)a:{var e=w;b=b.split(".");for(var h=0;h<b.length-1;h++){var k=b[h];if(!(k in e))break a;e=e[k]}b=b[b.length-1];h=e[b];d=d(h);d!=h&&d!=null&&u(e,b,{configurable:!0,writable:!0,value:d})}}function z(b){function d(h){return b.next(h)}function e(h){return b.throw(h)}return new Promise(function(h,k){function m(n){n.done?h(n.value):Promise.resolve(n.value).then(d,e).then(m,k)}m(b.next())})}y("globalThis",function(b){return b||w});/*
+
+ Copyright The Closure Library Authors.
+ SPDX-License-Identifier: Apache-2.0
+*/
+function A(b,d){function e(){}e.prototype=d.prototype;b.i=d.prototype;b.prototype=new e;b.prototype.constructor=b;b.h=function(h,k,m){for(var n=Array(arguments.length-2),p=2;p<arguments.length;p++)n[p-2]=arguments[p];return d.prototype[k].apply(h,n)}};function B(b,d,e="*"){function h(a){if(typeof a==="string")return F.encode(a).buffer;if(a instanceof ArrayBuffer)return a.slice(0);if(ArrayBuffer.isView(a))return a.buffer.slice(a.byteOffset,a.byteOffset+a.byteLength);throw Error("Invalid data type");}function k(a){a=h(a);var f={type:"send",data:new Uint8Array(a)},g;(g=r)==null||g.postMessage(f,[a])}function m(){if(!r)throw Error("Data port not captured yet.");r.onmessage=a=>{if(a.data.type==="message"){a=new MessageEvent("message",{data:G.decode(a.data.data)});
+let f;(f=c.onmessage)==null||f.call(c,a);c.dispatchEvent(a)}}}function n(){if(!t)throw Error("Control port not captured yet.");t.onmessage=a=>{switch(a.data.type){case "open":l=1;var f=new Event("open"),g;(g=c.onopen)==null||g.call(c,f);c.dispatchEvent(f);q.forEach(H=>{k(H)});q=[];break;case "close":g=a.data;l=3;g=new CloseEvent("close",{code:g.code,reason:g.reason,wasClean:g.wasClean});(f=c.onclose)==null||f.call(c,g);c.dispatchEvent(g);break;case "error":l=3;f=new Event("error");let x;(x=c.onerror)==
+null||x.call(c,f);c.dispatchEvent(f)}}}function p(a){return z(function*(){var f=new MessageChannel;t=f.port1;var g=new MessageChannel;r=g.port1;n();m();window.parent.postMessage({type:"websocket_open",portOrdering:["control","data"],url:b,protocols:a||[],connectionId:I},e,[f.port2,g.port2])}())}var c=Reflect.construct(EventTarget,[],new.target);c.CONNECTING=0;c.OPEN=1;c.CLOSING=2;c.CLOSED=3;c.url=b;c.binaryType="arraybuffer";c.protocol="";c.extensions="";var l=0,t=null,r=null,q=[],F=new TextEncoder,
+G=new TextDecoder;c.onopen=null;c.onmessage=null;c.onclose=null;c.onerror=null;Object.defineProperty(c,"readyState",{get:()=>l,enumerable:!0,configurable:!0});Object.defineProperty(c,"bufferedAmount",{get:()=>{var a=0;q.forEach(f=>{a+=typeof f==="string"?f.length:f.byteLength});return a},enumerable:!0,configurable:!0});var I=function(){var a;return((a=globalThis.crypto)==null?0:a.randomUUID)?globalThis.crypto.randomUUID():"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,f=>{var g=Math.random()*
+16|0;return(f==="x"?g:g&3|8).toString(16)})}();c.send=a=>{if(l===1)a instanceof Blob?a.arrayBuffer().then(f=>{k(f)}):k(a);else if(l===0)if(typeof a==="string")q.push(a);else if(a instanceof ArrayBuffer||ArrayBuffer.isView(a))q.push(h(a));else throw Error("Sending Blob is not supported before the connection is open.");else console.debug("WebSocket send called in CLOSING or CLOSED state; ignored.")};c.close=(a=1E3,f="")=>{if(l!==2&&l!==3){l=2;a={type:"close",code:a,reason:f,wasClean:a===1E3};var g;
+(g=t)==null||g.postMessage(a)}};Promise.resolve().then(()=>p(d));return c}A(B,EventTarget);var C=document.currentScript,D=C==null?void 0:C.getAttribute("ws-interception-config");if(!D)throw Error("WebSocket Interceptor: Missing ws-interception-config attribute in the script tag.");var E=JSON.parse(D);if(!E.parentOrigin||typeof E.parentOrigin!=="string")throw Error("WebSocket Interceptor: Invalid parentOrigin in ws-interception-config");
+(function(b){var d=Object.getOwnPropertyDescriptor(window,"WebSocket");if(!d||d.writable||d.configurable)d=Object.assign(function(e,h){try{let k=(new URL(e)).hostname;if(b.proxiedDomains.some(m=>k===m||k.endsWith(`.${m}`)))return new B(e,h,b.parentOrigin)}catch(k){throw window.parent.postMessage({type:"websocket_blocked",url:e,reason:"blocked_invalid_url"},b.parentOrigin),new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");}window.parent.postMessage({type:"websocket_blocked",
+url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");},{CONNECTING:0,OPEN:1,CLOSING:2,CLOSED:3}),Object.defineProperty(window,"WebSocket",{value:d,writable:!1,configurable:!1})})({proxiedDomains:E.proxiedDomains||[],parentOrigin:E.parentOrigin});}).call(this);
+</script><script data-bard-client-injected="true">((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedGenerateImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedImageTransformModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-3-flash-preview","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-3.1-flash-image","imageTransformModelName":"gemini-3-pro-image","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20","gemini-2.5-flash-preview-09-2025"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"],"deprecatedGenerateImageModelNames":["gemini-2.5-flash-image-preview","gemini-2.5-flash-image","gemini-3.1-flash-image-preview"],"deprecatedImageTransformModelNames":["gemini-3-pro-image-preview-11-2025"]})</script><script data-bard-client-injected="true">(function() {
+  const OVERLAY_SELECTOR =
+    'dialog[open], [role="dialog"], [role="alertdialog"], [role="menu"], [role="listbox"], [role="combobox"]';
+
+  function isVisibleOverlay(element) {
+    if (element.closest('[hidden], [aria-hidden="true"], [inert]')) {
+      return false;
+    }
+    if (window.getComputedStyle(element).visibility === 'hidden') {
+      return false;
+    }
+    for (let cur = element; cur; cur = cur.parentElement) {
+      if (window.getComputedStyle(cur).display === 'none') {
+        return false;
+      }
+    }
+    return true;
+  }
+
+  function hasOpenOverlay() {
+    const candidates = document.querySelectorAll(OVERLAY_SELECTOR);
+    for (let i = 0; i < candidates.length; i++) {
+      if (isVisibleOverlay(candidates[i])) {
+        return true;
+      }
+    }
+    try {
+      if (document.querySelector('[popover]:popover-open')) {
+        return true;
+      }
+    } catch (e) {
+      // Ignore engines that do not support :popover-open.
+    }
+    return false;
+  }
+
+  function isNonEmptySearchInput(target) {
+    return (
+      Boolean(target) &&
+      target.tagName === 'INPUT' &&
+      typeof target.type === 'string' &&
+      target.type.toLowerCase() === 'search' &&
+      typeof target.value === 'string' &&
+      target.value.length > 0
+    );
+  }
+
+  function shouldIgnoreEscape(event) {
+    return (
+      event.key !== 'Escape' ||
+      event.altKey ||
+      event.ctrlKey ||
+      event.metaKey ||
+      event.shiftKey ||
+      event.isComposing ||
+      event.repeat ||
+      event.keyCode === 229 ||
+      isNonEmptySearchInput(event.target)
+    );
+  }
+
+  let shouldIgnoreCaptureState = false;
+
+  window.addEventListener(
+    'keydown',
+    function(event) {
+      if (event.key === 'Escape') {
+        shouldIgnoreCaptureState =
+          hasOpenOverlay() || isNonEmptySearchInput(event.target);
+      }
+    },
+    {capture: true},
+  );
+
+  window.addEventListener('keydown', function(event) {
+    if (
+      shouldIgnoreEscape(event) ||
+      event.defaultPrevented ||
+      shouldIgnoreCaptureState
+    ) {
+      return;
+    }
+    const wasBlockedOnCapture = shouldIgnoreCaptureState;
+    queueMicrotask(function() {
+      if (event.defaultPrevented || wasBlockedOnCapture) {
+        return;
+      }
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({'type': 'escapeKey'}, '*');
+      }
+    });
+  });
+})();</script><script data-bard-client-injected="true">(function() {
+  function normalizeSlug(str) {
+    try {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^p{L}p{N}s_-]/gu, '')
+        .replace(/s+/g, '-');
+    } catch (e) {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^a-z0-9s_-]/g, '')
+        .replace(/s+/g, '-');
+    }
+  }
+
+  function findTargetElement(hash) {
+    if (!hash || hash === '#') {
+      return null;
+    }
+    const rawId = hash.startsWith('#') ? hash.slice(1) : hash;
+    let decodedId = rawId;
+    try {
+      decodedId = decodeURIComponent(rawId);
+    } catch (e) {
+      // Ignore URI malformed errors.
+    }
+
+    // 1. Direct ID match (raw and decoded).
+    let target = document.getElementById(rawId) || document.getElementById(decodedId);
+    if (target) {
+      return target;
+    }
+
+    // 2. Name attribute match (<a name="...">).
+    try {
+      if (typeof CSS !== 'undefined' && CSS.escape) {
+        target =
+          document.querySelector('[name="' + CSS.escape(rawId) + '"]') ||
+          document.querySelector('[name="' + CSS.escape(decodedId) + '"]');
+      } else {
+        const namedElements = document.getElementsByName(rawId);
+        if (namedElements && namedElements.length > 0) {
+          return namedElements[0];
+        }
+      }
+    } catch (e) {
+      // Ignore querySelector syntax errors.
+    }
+    if (target) {
+      return target;
+    }
+
+    // 3. Match heading text by slug (for Markdown TOCs where headings lack explicit IDs).
+    const targetSlug = normalizeSlug(decodedId);
+    if (targetSlug) {
+      for (const heading of document.querySelectorAll('h1, h2, h3, h4, h5, h6')) {
+        if (normalizeSlug(heading.textContent || '') === targetSlug) {
+          return heading;
+        }
+      }
+    }
+
+    return null;
+  }
+
+  document.addEventListener('click', function(event) {
+    const target = event.target;
+    const anchor = target && typeof target.closest === 'function' ? target.closest('a') : null;
+    if (!anchor) {
+      return;
+    }
+
+    const href = anchor.getAttribute('href');
+    if (
+      !href ||
+      href.trim().toLowerCase().startsWith('javascript:') ||
+      anchor.hasAttribute('download')
+    ) {
+      return;
+    }
+
+    // Check if the link is an in-page hash / anchor link.
+    if (href.startsWith('#')) {
+      event.preventDefault();
+      const targetElement = findTargetElement(href);
+      if (targetElement) {
+        targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+      }
+      return;
+    }
+
+    // Check if the URL has the same origin/pathname but with a hash.
+    try {
+      const url = new URL(anchor.href, window.location.href);
+      if (
+        url.hash &&
+        url.origin === window.location.origin &&
+        url.pathname === window.location.pathname
+      ) {
+        event.preventDefault();
+        const targetElement = findTargetElement(url.hash);
+        if (targetElement) {
+          targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+        }
+        return;
+      }
+    } catch (e) {
+      // Fall through if URL parsing fails.
+    }
+
+    // For all external or full navigation links, prevent iframe-level navigation
+    // (which breaks in AGSA WebView or sandboxed iframes) and ensure they open
+    // safely in a new tab/window.
+    if (anchor.target !== '_blank') {
+      event.preventDefault();
+      window.open(anchor.href, '_blank', 'noopener,noreferrer');
+    }
+  }, {capture: true});
+})();</script><script data-bard-client-injected="true">(function(){'use strict';function a(){window.parent.postMessage({type:"interaction"},"*")}window.addEventListener("click",a,{capture:!0,passive:!0});window.addEventListener("touchstart",a,{capture:!0,passive:!0});window.addEventListener("keydown",a,{capture:!0,passive:!0});}).call(this);
+</script><script data-bard-client-injected="true">(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Nexus: Simulasi Paradoks Ulang Tahun</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&amp;family=JetBrains+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: #060812;
+            background-image: 
+                radial-gradient(circle at 20% 20%, rgba(139, 92, 246, 0.14), transparent 30%),
+                radial-gradient(circle at 80% 80%, rgba(236, 72, 153, 0.12), transparent 30%);
+            color: #f8fafc;
+            overflow-x: hidden;
+        }
+        .font-mono-code {
+            font-family: 'JetBrains Mono', monospace;
+        }
+        .glass-card {
+            background: rgba(15, 20, 38, 0.72);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(148, 163, 184, 0.15);
+            box-shadow: 0 12px 35px -10px rgba(0, 0, 0, 0.75);
+        }
+        .collision-pulse {
+            animation: pulseGlow 1.5s infinite;
+        }
+        @keyframes pulseGlow {
+            0%, 100% { box-shadow: 0 0 15px rgba(244, 63, 94, 0.5); }
+            50% { box-shadow: 0 0 30px rgba(244, 63, 94, 0.9); }
+        }
+        /* Animasi masuk kartu avatar */
+        @keyframes popIn {
+            0% { transform: scale(0.5); opacity: 0; }
+            80% { transform: scale(1.08); opacity: 1; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+        .avatar-pop {
+            animation: popIn 0.35s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+        }
+        input[type=range] {
+            accent-color: #ec4899;
+        }
+    </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.pointer-events-auto{pointer-events:auto}.absolute{position:absolute}.relative{position:relative}.bottom-1\.5{bottom:0.375rem}.bottom-2\.5{bottom:0.625rem}.left-2\.5{left:0.625rem}.left-3{left:0.75rem}.right-2{right:0.5rem}.right-3{right:0.75rem}.top-2{top:0.5rem}.z-10{z-index:10}.mx-auto{margin-left:auto;margin-right:auto}.my-auto{margin-top:auto;margin-bottom:auto}.mb-1{margin-bottom:0.25rem}.mb-1\.5{margin-bottom:0.375rem}.mb-2{margin-bottom:0.5rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-1\.5{margin-top:0.375rem}.mt-2{margin-top:0.5rem}.mt-3{margin-top:0.75rem}.mt-4{margin-top:1rem}.block{display:block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-10{height:2.5rem}.h-2{height:0.5rem}.h-3{height:0.75rem}.h-56{height:14rem}.h-\[360px\]{height:360px}.h-full{height:100%}.max-h-28{max-height:7rem}.min-h-screen{min-height:100vh}.w-10{width:2.5rem}.w-12{width:3rem}.w-full{width:100%}.max-w-7xl{max-width:80rem}.shrink-0{flex-shrink:0}.flex-grow{flex-grow:1}.transform{transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-grab{cursor:grab}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.items-baseline{align-items:baseline}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-l-4{border-left-width:4px}.border-t{border-top-width:1px}.border-amber-500\/40{border-color:rgb(245 158 11 / 0.4)}.border-amber-500\/50{border-color:rgb(245 158 11 / 0.5)}.border-cyan-500\/40{border-color:rgb(6 182 212 / 0.4)}.border-emerald-500\/40{border-color:rgb(16 185 129 / 0.4)}.border-fuchsia-500\/30{border-color:rgb(217 70 239 / 0.3)}.border-fuchsia-500\/40{border-color:rgb(217 70 239 / 0.4)}.border-rose-500\/40{border-color:rgb(244 63 94 / 0.4)}.border-slate-700{--tw-border-opacity:1;border-color:rgb(51 65 85 / var(--tw-border-opacity, 1))}.border-slate-700\/80{border-color:rgb(51 65 85 / 0.8)}.border-slate-800{--tw-border-opacity:1;border-color:rgb(30 41 59 / var(--tw-border-opacity, 1))}.border-violet-400\/30{border-color:rgb(167 139 250 / 0.3)}.border-violet-400\/60{border-color:rgb(167 139 250 / 0.6)}.border-violet-500\/30{border-color:rgb(139 92 246 / 0.3)}.border-violet-500\/40{border-color:rgb(139 92 246 / 0.4)}.border-l-amber-500{--tw-border-opacity:1;border-left-color:rgb(245 158 11 / var(--tw-border-opacity, 1))}.border-l-fuchsia-500{--tw-border-opacity:1;border-left-color:rgb(217 70 239 / var(--tw-border-opacity, 1))}.bg-amber-500\/20{background-color:rgb(245 158 11 / 0.2)}.bg-cyan-500\/20{background-color:rgb(6 182 212 / 0.2)}.bg-emerald-500\/20{background-color:rgb(16 185 129 / 0.2)}.bg-fuchsia-500\/20{background-color:rgb(217 70 239 / 0.2)}.bg-rose-500\/20{background-color:rgb(244 63 94 / 0.2)}.bg-slate-800{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.bg-slate-900\/80{background-color:rgb(15 23 42 / 0.8)}.bg-slate-900\/90{background-color:rgb(15 23 42 / 0.9)}.bg-slate-950{--tw-bg-opacity:1;background-color:rgb(2 6 23 / var(--tw-bg-opacity, 1))}.bg-slate-950\/75{background-color:rgb(2 6 23 / 0.75)}.bg-slate-950\/80{background-color:rgb(2 6 23 / 0.8)}.bg-slate-950\/90{background-color:rgb(2 6 23 / 0.9)}.bg-violet-500\/20{background-color:rgb(139 92 246 / 0.2)}.bg-violet-500\/25{background-color:rgb(139 92 246 / 0.25)}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-cyan-500{--tw-gradient-from:#06b6d4 var(--tw-gradient-from-position);--tw-gradient-to:rgb(6 182 212 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-violet-400{--tw-gradient-from:#a78bfa var(--tw-gradient-from-position);--tw-gradient-to:rgb(167 139 250 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-violet-600{--tw-gradient-from:#7c3aed var(--tw-gradient-from-position);--tw-gradient-to:rgb(124 58 237 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-fuchsia-400{--tw-gradient-to:rgb(232 121 249 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #e879f9 var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-amber-300{--tw-gradient-to:#fcd34d var(--tw-gradient-to-position)}.to-emerald-400{--tw-gradient-to:#34d399 var(--tw-gradient-to-position)}.to-fuchsia-600{--tw-gradient-to:#c026d3 var(--tw-gradient-to-position)}.bg-clip-text{-webkit-background-clip:text;background-clip:text}.p-0\.5{padding:0.125rem}.p-3{padding:0.75rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.px-1\.5{padding-left:0.375rem;padding-right:0.375rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.pr-1{padding-right:0.25rem}.pt-4{padding-top:1rem}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-\[9px\]{font-size:9px}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.tracking-wider{letter-spacing:0.05em}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77 / var(--tw-text-opacity, 1))}.text-amber-400{--tw-text-opacity:1;color:rgb(251 191 36 / var(--tw-text-opacity, 1))}.text-cyan-300{--tw-text-opacity:1;color:rgb(103 232 249 / var(--tw-text-opacity, 1))}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183 / var(--tw-text-opacity, 1))}.text-emerald-400{--tw-text-opacity:1;color:rgb(52 211 153 / var(--tw-text-opacity, 1))}.text-fuchsia-300{--tw-text-opacity:1;color:rgb(240 171 252 / var(--tw-text-opacity, 1))}.text-fuchsia-400{--tw-text-opacity:1;color:rgb(232 121 249 / var(--tw-text-opacity, 1))}.text-rose-300{--tw-text-opacity:1;color:rgb(253 164 175 / var(--tw-text-opacity, 1))}.text-slate-100{--tw-text-opacity:1;color:rgb(241 245 249 / var(--tw-text-opacity, 1))}.text-slate-200{--tw-text-opacity:1;color:rgb(226 232 240 / var(--tw-text-opacity, 1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-transparent{color:transparent}.text-violet-200{--tw-text-opacity:1;color:rgb(221 214 254 / var(--tw-text-opacity, 1))}.text-violet-300{--tw-text-opacity:1;color:rgb(196 181 253 / var(--tw-text-opacity, 1))}.text-violet-400{--tw-text-opacity:1;color:rgb(167 139 250 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-fuchsia-600\/25{--tw-shadow-color:rgb(192 38 211 / 0.25);--tw-shadow:var(--tw-shadow-colored)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.duration-500{transition-duration:500ms}.hover\:bg-amber-500\/30:hover{background-color:rgb(245 158 11 / 0.3)}.hover\:bg-cyan-500\/30:hover{background-color:rgb(6 182 212 / 0.3)}.hover\:bg-emerald-500\/30:hover{background-color:rgb(16 185 129 / 0.3)}.hover\:bg-slate-700:hover{--tw-bg-opacity:1;background-color:rgb(51 65 85 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-800:hover{--tw-bg-opacity:1;background-color:rgb(30 41 59 / var(--tw-bg-opacity, 1))}.hover\:bg-violet-500\/30:hover{background-color:rgb(139 92 246 / 0.3)}.hover\:bg-violet-500\/35:hover{background-color:rgb(139 92 246 / 0.35)}.hover\:from-violet-500:hover{--tw-gradient-from:#8b5cf6 var(--tw-gradient-from-position);--tw-gradient-to:rgb(139 92 246 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.hover\:to-fuchsia-500:hover{--tw-gradient-to:#d946ef var(--tw-gradient-to-position)}.focus\:border-fuchsia-500:focus{--tw-border-opacity:1;border-color:rgb(217 70 239 / var(--tw-border-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.active\:scale-95:active{--tw-scale-x:.95;--tw-scale-y:.95;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.active\:cursor-grabbing:active{cursor:grabbing}@media (min-width: 640px){.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-center{align-items:center}.sm\:p-5{padding:1.25rem}.sm\:p-6{padding:1.5rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}}@media (min-width: 1024px){.lg\:col-span-5{grid-column:span 5 / span 5}.lg\:col-span-7{grid-column:span 7 / span 7}.lg\:w-auto{width:auto}.lg\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.lg\:flex-row{flex-direction:row}.lg\:items-center{align-items:center}.lg\:justify-end{justify-content:flex-end}}</style></head>
+<body class="min-h-screen p-3 sm:p-6 flex flex-col justify-between">
+
+    <!-- HEADER -->
+    <header class="max-w-7xl w-full mx-auto mb-6">
+        <div class="glass-card rounded-2xl p-4 sm:p-5 flex flex-col lg:flex-row justify-between items-start lg:items-center gap-4">
+            <div>
+                <div class="flex flex-wrap items-center gap-2">
+                    <span class="px-2.5 py-0.5 text-xs font-mono-code font-bold rounded-full bg-fuchsia-500/20 text-fuchsia-300 border border-fuchsia-500/40">
+                        PARADOX LAB • SONIC EDITION
+                    </span>
+                    <button id="audio-btn" onclick="toggleAudio()" class="px-3 py-0.5 text-xs font-mono-code rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 hover:bg-emerald-500/30 transition flex items-center gap-1.5">
+                        <span id="audio-icon">🔊</span>
+                        <span id="audio-label">Suara Sintetis: AKTIF</span>
+                    </button>
+                    <button id="bgm-btn" onclick="toggleBGM()" class="px-3 py-0.5 text-xs font-mono-code rounded-full bg-violet-500/25 text-violet-200 border border-violet-400/60 hover:bg-violet-500/35 transition flex items-center gap-1.5">
+                        <span id="bgm-icon">🎶</span>
+                        <span id="bgm-label">Backsound Semangat: ON</span>
+                    </button>
+                </div>
+                <h1 class="text-2xl sm:text-3xl font-extrabold mt-1.5 bg-gradient-to-r from-violet-400 via-fuchsia-400 to-amber-300 bg-clip-text text-transparent">
+                    Birthday Nexus: Paradoks Ulang Tahun
+                </h1>
+                <!-- Identitas Mahasiswa -->
+                <div class="flex flex-wrap items-center gap-2 mt-2">
+                    <span class="px-3 py-1 rounded-lg bg-slate-900/90 border border-violet-500/30 text-xs text-slate-200 flex items-center gap-1.5">
+                        <span>👤 Nama:</span>
+                        <strong class="text-violet-300">Atisya Ekaputri Askar</strong>
+                    </span>
+                    <span class="px-3 py-1 rounded-lg bg-slate-900/90 border border-fuchsia-500/30 text-xs text-slate-200 flex items-center gap-1.5 font-mono-code">
+                        <span>🆔 NIM:</span>
+                        <strong class="text-fuchsia-300">2025230017</strong>
+                    </span>
+                </div>
+                <p class="text-xs sm:text-sm text-slate-400 mt-1.5">
+                    Mengapa hanya butuh <strong class="text-fuchsia-300">23 orang</strong> di satu ruangan agar peluang ulang tahun kembar menembus <strong class="text-amber-300">&gt; 50%</strong>?
+                </p>
+            </div>
+
+            <div class="flex items-center gap-3 w-full lg:w-auto justify-between lg:justify-end">
+                <button onclick="downloadHTML()" class="px-4 py-2.5 rounded-xl bg-violet-500/20 hover:bg-violet-500/30 text-violet-200 border border-violet-500/40 text-xs font-bold transition flex items-center gap-2">
+                    <span>⬇ Simpan Simulasi (.html)</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN GRID -->
+    <main class="max-w-7xl w-full mx-auto grid grid-cols-1 lg:grid-cols-12 gap-6 flex-grow">
+
+        <!-- KOLOM KIRI: RUANG EKSPERIMEN & AVATAR (7 Kolom) -->
+        <section class="lg:col-span-7 flex flex-col gap-6">
+            
+            <!-- Panel Kontrol Interaktif -->
+            <div class="glass-card rounded-2xl p-4 sm:p-5">
+                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-4">
+                    <div>
+                        <span class="text-[11px] font-mono-code uppercase tracking-wider text-slate-400">Kapasitas Ruangan Saat Ini</span>
+                        <div class="flex items-baseline gap-3 mt-0.5">
+                            <span id="people-count-display" class="text-3xl font-extrabold font-mono-code text-white">0</span>
+                            <span class="text-sm text-slate-400">Orang di dalam ruangan</span>
+                        </div>
+                    </div>
+
+                    <!-- Tombol Aksi Cepat -->
+                    <div class="flex flex-wrap gap-2">
+                        <button onclick="addPerson(true)" class="px-4 py-2.5 rounded-xl bg-gradient-to-r from-violet-600 to-fuchsia-600 hover:from-violet-500 hover:to-fuchsia-500 text-white font-bold text-xs sm:text-sm shadow-lg shadow-fuchsia-600/25 transition transform active:scale-95">
+                            ➕ Tambah 1 Orang
+                        </button>
+                        <button onclick="autoFillToCollision()" id="btn-auto-collision" class="px-3.5 py-2.5 rounded-xl bg-amber-500/20 hover:bg-amber-500/30 text-amber-300 border border-amber-500/40 font-bold text-xs sm:text-sm transition">
+                            ⚡ Auto Isi Sampai Kembar
+                        </button>
+                        <button onclick="resetRoom()" class="px-3.5 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700 text-xs sm:text-sm font-semibold transition">
+                            🔄 Kosongkan
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Slider Target Jumlah Orang -->
+                <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-3">
+                    <div class="flex justify-between text-xs mb-1.5">
+                        <span class="text-slate-400">Atur Langsung Jumlah Orang (1 - 100):</span>
+                        <span id="slider-prob-preview" class="font-mono-code font-bold text-fuchsia-400">Peluang Teoritis: 0.0%</span>
+                    </div>
+                    <input type="range" id="people-slider" min="0" max="100" value="0" oninput="setRoomPopulation(this.value)" class="w-full h-2 bg-slate-800 rounded-lg cursor-pointer">
+                    <div class="flex justify-between text-[10px] font-mono-code text-slate-500 mt-1">
+                        <span>0</span>
+                        <span class="text-amber-400 font-bold">23 (50.7%)</span>
+                        <span>50 (97.0%)</span>
+                        <span>75 (99.9%)</span>
+                        <span>100 (99.99%)</span>
+                    </div>
+                </div>
+
+                <!-- Panel Mode Simulasi: Acak Alami vs Terkunci -->
+                <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-3 mt-3 grid grid-cols-1 sm:grid-cols-2 gap-3 items-center">
+                    <div>
+                        <label class="block text-[11px] font-mono-code uppercase tracking-wider text-slate-400 mb-1">
+                            Mode Kemunculan Tanggal Kembar
+                        </label>
+                        <select id="sim-mode-select" onchange="handleSimModeChange()" class="w-full bg-slate-950 border border-slate-700 rounded-lg px-3 py-2 text-xs text-slate-100 focus:outline-none focus:border-fuchsia-500">
+                            <option value="random">🎲 Acak Alami (Probabilitas Murni)</option>
+                            <option value="locked">🔒 Mode Terkunci (Target Orang Ke-N)</option>
+                        </select>
+                    </div>
+
+                    <div id="locked-target-box" class="hidden">
+                        <div class="flex items-center justify-between gap-2 mb-1.5">
+                            <label class="text-[11px] font-mono-code uppercase tracking-wider text-amber-400">
+                                Jumlah Tanggal Kembar:
+                            </label>
+                            <div class="flex items-center gap-1.5">
+                                <input type="number" id="locked-pair-count" min="1" max="10" value="1" onchange="onLockedPairCountChange()" class="w-12 bg-slate-950 border border-amber-500/50 rounded-lg px-1.5 py-1 text-xs font-mono-code font-bold text-amber-300 focus:outline-none text-center">
+                                <span class="text-[11px] text-slate-400">Pasang</span>
+                                <button onclick="randomizeLockedPairs()" class="px-2 py-1 rounded bg-amber-500/20 hover:bg-amber-500/30 text-amber-300 border border-amber-500/40 text-[10px] font-mono-code transition" title="Acak Nomor Pasangan">
+                                    🎲 Acak
+                                </button>
+                            </div>
+                        </div>
+                        <div id="locked-pairs-list" class="flex flex-col gap-1.5 max-h-28 overflow-y-auto pr-1">
+                            <!-- Input pasangan kembar di-render dinamis -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stage Ruangan & Jaringan Koneksi -->
+            <div class="glass-card rounded-2xl p-5 flex flex-col flex-grow justify-between relative overflow-hidden">
+                
+                <!-- Banner Status Tabrakan Ulang Tahun -->
+                <div id="status-banner" class="w-full bg-slate-900/90 border border-slate-700/80 rounded-xl p-3.5 mb-4 flex items-center justify-between gap-3 transition-all duration-300">
+                    <div class="flex items-center gap-3">
+                        <div id="status-icon" class="w-10 h-10 rounded-xl bg-violet-500/20 border border-violet-400/30 flex items-center justify-center text-xl shrink-0">🎂</div>
+                        <div>
+                            <div class="text-[10px] font-mono-code uppercase tracking-wider text-violet-400">DETEKTOR TANGGAL KEMBAR</div>
+                            <p id="status-text" class="text-xs sm:text-sm font-medium text-slate-200">Klik <strong>Tambah 1 Orang</strong> atau geser slider untuk mulai mengundang tamu ke ruangan!</p>
+                        </div>
+                    </div>
+                    <div id="pair-counter-badge" class="hidden shrink-0 px-3 py-1 rounded-lg bg-rose-500/20 border border-rose-500/40 text-rose-300 font-mono-code text-xs font-bold">
+                        0 Pasang
+                    </div>
+                </div>
+
+                <!-- Grid Kartu Peserta di Ruangan -->
+                <div class="relative w-full h-[360px] rounded-xl overflow-hidden border border-slate-800 bg-slate-950 my-auto">
+                    <div id="three-stage" class="w-full h-full cursor-grab active:cursor-grabbing"><canvas width="940" height="538" style="display: block; width: 627px; height: 359px;"></canvas></div>
+                    <div class="absolute bottom-2.5 left-3 right-3 flex justify-between items-center pointer-events-none">
+                        <span class="px-2.5 py-1 rounded-lg bg-slate-950/80 border border-slate-800 text-[10px] font-mono-code text-slate-400">
+                            🖱️ Geser untuk putar 3D • Scroll untuk zoom
+                        </span>
+                        <button onclick="resetCamera3D()" class="pointer-events-auto px-2.5 py-1 rounded-lg bg-slate-900/90 hover:bg-slate-800 border border-slate-700 text-[10px] font-mono-code text-cyan-300 transition">
+                            🎥 Reset Kamera
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Simulasi Monte Carlo Massal (1000 Ruangan) -->
+                <div class="w-full border-t border-slate-800 pt-4 mt-4 flex flex-wrap items-center justify-between gap-3">
+                    <div class="text-xs text-slate-400">
+                        Uji empiris dengan <strong class="text-slate-200" id="mc-n-label">23</strong> orang di 1.000 ruangan acak:
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <button onclick="runMonteCarloRooms(1000)" class="px-4 py-2 rounded-xl bg-cyan-500/20 hover:bg-cyan-500/30 text-cyan-300 border border-cyan-500/40 text-xs font-bold transition flex items-center gap-1.5">
+                            <span>🧪 Simulasi 1.000 Ruangan</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- KOLOM KANAN: GRAFIK PROBABILITAS & ANALITIK (5 Kolom) -->
+        <section class="lg:col-span-5 flex flex-col gap-6">
+            
+            <!-- Metrik Kunci -->
+            <div class="grid grid-cols-2 gap-3">
+                <div class="glass-card rounded-2xl p-4 border-l-4 border-l-fuchsia-500">
+                    <span class="text-[11px] font-mono-code text-slate-400 uppercase">Peluang Minimal 1 Kembar</span>
+                    <div id="metric-theoretical" class="text-2xl sm:text-3xl font-extrabold font-mono-code text-fuchsia-400 mt-1">0.00%</div>
+                    <span class="text-[11px] text-slate-500">Rumus: 1 - (365! / (365ⁿ · (365-n)!))</span>
+                </div>
+                <div class="glass-card rounded-2xl p-4 border-l-4 border-l-amber-500">
+                    <span class="text-[11px] font-mono-code text-slate-400 uppercase">Kombinasi Pasangan</span>
+                    <div id="metric-pairs" class="text-2xl sm:text-3xl font-extrabold font-mono-code text-amber-300 mt-1">-0</div>
+                    <span class="text-[11px] text-slate-500">Rumus: n × (n - 1) / 2 perbandingan</span>
+                </div>
+            </div>
+
+            <!-- Hasil Uji Monte Carlo 1.000 Ruangan -->
+            <div id="mc-result-card" class="glass-card rounded-2xl p-4 hidden">
+                <div class="flex justify-between items-center mb-2">
+                    <span class="text-xs font-bold text-cyan-300">📊 Hasil Uji 1.000 Ruangan Acak (N = <span id="mc-tested-n">23</span>)</span>
+                    <span id="mc-win-rate" class="font-mono-code text-sm font-bold text-emerald-400">0%</span>
+                </div>
+                <div class="w-full h-3 bg-slate-900 rounded-full overflow-hidden p-0.5 border border-slate-800">
+                    <div id="mc-bar" class="h-full bg-gradient-to-r from-cyan-500 to-emerald-400 rounded-full transition-all duration-500" style="width: 0%"></div>
+                </div>
+                <p id="mc-summary" class="text-[11px] text-slate-400 mt-2">
+                    Dari 1.000 simulasi ruangan, ditemukan 0 ruangan yang memiliki tanggal lahir kembar.
+                </p>
+            </div>
+
+            <!-- Grafik Kurva Eksponensial D3.js -->
+            <div class="glass-card rounded-2xl p-5 flex-grow flex flex-col">
+                <div class="flex justify-between items-center mb-2">
+                    <div>
+                        <h3 class="text-sm font-bold text-slate-100">Kurva Peluang Paradoks Ulang Tahun</h3>
+                        <p class="text-xs text-slate-400">Pertumbuhan peluang eksponensial seiring bertambahnya orang</p>
+                    </div>
+                    <span class="text-[10px] font-mono-code px-2 py-1 rounded bg-fuchsia-500/20 text-fuchsia-300">KURVA 3D LIVE</span>
+                </div>
+
+                <div class="relative w-full h-56 mt-1 rounded-xl overflow-hidden border border-slate-800 bg-slate-950/90">
+                    <div id="paradox-chart" class="w-full h-full cursor-grab active:cursor-grabbing"><canvas width="643" height="334" style="display: block; width: 429px; height: 223px;"></canvas></div>
+                    <div class="absolute top-2 right-2 flex items-center gap-1 z-10">
+                        <button onclick="zoomChart3D(-1.5)" class="px-2 py-0.5 rounded bg-slate-900/90 hover:bg-slate-800 border border-slate-700 text-[11px] font-mono-code font-bold text-cyan-300 transition" title="Perbesar Kurva (Zoom In)">+</button>
+                        <button onclick="zoomChart3D(1.5)" class="px-2 py-0.5 rounded bg-slate-900/90 hover:bg-slate-800 border border-slate-700 text-[11px] font-mono-code font-bold text-cyan-300 transition" title="Perkecil Kurva (Zoom Out)">-</button>
+                        <button onclick="resetChartCamera3D()" class="px-2 py-0.5 rounded bg-slate-900/90 hover:bg-slate-800 border border-slate-700 text-[10px] font-mono-code text-slate-300 transition" title="Reset Zoom &amp; Sudut Kurva">1:1</button>
+                    </div>
+                    <span class="absolute bottom-1.5 left-2.5 text-[9px] font-mono-code text-slate-300 pointer-events-none bg-slate-950/75 px-2 py-0.5 rounded">
+                        🖱️ Geser putar • Scroll / tombol +/- zoom • 🟡 23 Org (50.7%) • 🔵 Populasi Aktif
+                    </span>
+                </div>
+
+                <!-- Penjelasan Intuitif -->
+                <div class="mt-3 p-3.5 rounded-xl bg-slate-900/80 border border-slate-800 text-xs text-slate-300 leading-relaxed">
+                    <strong class="text-amber-300">🧠 Rahasia di Balik Paradoks Ini:</strong><br>
+                    Otak manusia sering keliru mengira kita mencari orang yang ulang tahunnya sama dengan <em>kita sendiri</em>. Padahal, kita membandingkan <strong>semua pasang orang</strong> di ruangan! Dengan <strong>23 orang</strong>, tercipta <strong class="text-amber-300">253 pasang perbandingan</strong> berbeda (<span class="font-mono-code">23 × 22 / 2</span>), membuat peluang terjadinya minimal satu kecocokan melampaui <strong class="text-fuchsia-400">50,7%</strong>.
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <script>
+        // --- 1. SISTEM AUDIO SINTETIS & BACKSOUND SEMANGAT (TONE.JS) ---
+        let audioEnabled = true;
+        let bgmEnabled = true;
+        let popSynth = null;
+        let chordSynth = null;
+        let bgmBassSynth = null;
+        let bgmPadSynth = null;
+        let bgmLeadSynth = null;
+        let bgmLoop = null;
+        let isAudioInitialized = false;
+
+        // Tangga nada pentatonik mayor agar setiap orang yang masuk menghasilkan melodi harmonis
+        const pentatonicNotes = ["C4", "D4", "E4", "G4", "A4", "C5", "D5", "E5", "G5", "A5", "C6"];
+
+        async function ensureAudio() {
+            try {
+                if (typeof Tone !== 'undefined') {
+                    if (Tone.context.state !== 'running') {
+                        await Tone.start();
+                    }
+                    if (!isAudioInitialized) {
+                        popSynth = new Tone.Synth({
+                            oscillator: { type: "sine" },
+                            envelope: { attack: 0.005, decay: 0.12, sustain: 0.05, release: 0.3 }
+                        }).toDestination();
+                        popSynth.volume.value = -9;
+
+                        chordSynth = new Tone.PolySynth(Tone.Synth, {
+                            oscillator: { type: "triangle" },
+                            envelope: { attack: 0.02, decay: 0.3, sustain: 0.2, release: 0.8 }
+                        }).toDestination();
+                        chordSynth.volume.value = -7;
+
+                        // Synth Backsound Game Upbeat & Ceria
+                        bgmBassSynth = new Tone.Synth({
+                            oscillator: { type: "triangle" },
+                            envelope: { attack: 0.01, decay: 0.15, sustain: 0.2, release: 0.2 }
+                        }).toDestination();
+                        bgmBassSynth.volume.value = -17;
+
+                        bgmPadSynth = new Tone.PolySynth(Tone.Synth, {
+                            oscillator: { type: "sine" },
+                            envelope: { attack: 0.05, decay: 0.2, sustain: 0.3, release: 0.4 }
+                        }).toDestination();
+                        bgmPadSynth.volume.value = -20;
+
+                        bgmLeadSynth = new Tone.Synth({
+                            oscillator: { type: "square" },
+                            envelope: { attack: 0.01, decay: 0.14, sustain: 0.08, release: 0.2 }
+                        }).toDestination();
+                        bgmLeadSynth.volume.value = -21;
+
+                        // Pola lagu game arcade ceria & bersemangat (16 langkah, tempo 124 BPM)
+                        const upbeatPattern = [
+                            { bass: "C3", chord: ["C4", "E4", "G4"], lead: "E5" },
+                            { bass: null, chord: null, lead: "G5" },
+                            { bass: "G2", chord: null, lead: "A5" },
+                            { bass: null, chord: ["C4", "E4", "G4"], lead: "G5" },
+
+                            { bass: "A2", chord: ["A3", "C4", "E4"], lead: "E5" },
+                            { bass: null, chord: null, lead: "C5" },
+                            { bass: "E2", chord: null, lead: "D5" },
+                            { bass: null, chord: ["A3", "C4", "E4"], lead: "E5" },
+
+                            { bass: "F2", chord: ["F3", "A3", "C4"], lead: "F5" },
+                            { bass: null, chord: null, lead: "A5" },
+                            { bass: "C3", chord: null, lead: "G5" },
+                            { bass: null, chord: ["F3", "A3", "C4"], lead: "E5" },
+
+                            { bass: "G2", chord: ["G3", "B3", "D4"], lead: "D5" },
+                            { bass: "B2", chord: null, lead: "E5" },
+                            { bass: "D3", chord: ["G3", "B3", "D4"], lead: "G5" },
+                            { bass: "G2", chord: null, lead: "B5" }
+                        ];
+
+                        let step = 0;
+                        bgmLoop = new Tone.Loop((time) => {
+                            if (!bgmEnabled) return;
+                            const current = upbeatPattern[step % upbeatPattern.length];
+                            if (current.bass) {
+                                bgmBassSynth.triggerAttackRelease(current.bass, "8n", time);
+                            }
+                            if (current.chord) {
+                                bgmPadSynth.triggerAttackRelease(current.chord, "8n", time);
+                            }
+                            if (current.lead) {
+                                bgmLeadSynth.triggerAttackRelease(current.lead, "16n", time);
+                            }
+                            step++;
+                        }, "8n");
+
+                        Tone.Transport.bpm.value = 124;
+                        bgmLoop.start(0);
+
+                        isAudioInitialized = true;
+                    }
+                    if (bgmEnabled && Tone.Transport.state !== 'started') {
+                        Tone.Transport.start();
+                    }
+                    return true;
+                }
+            } catch (err) {
+                console.warn("Audio init skipped:", err);
+            }
+            return false;
+        }
+
+        function updateBGMButtonUI() {
+            const btn = document.getElementById('bgm-btn');
+            const icon = document.getElementById('bgm-icon');
+            const label = document.getElementById('bgm-label');
+            if (!btn) return;
+
+            if (bgmEnabled) {
+                icon.textContent = "🎶";
+                label.textContent = "Backsound Semangat: ON";
+                btn.className = "px-3 py-0.5 text-xs font-mono-code rounded-full bg-violet-500/25 text-violet-200 border border-violet-400/60 hover:bg-violet-500/35 transition flex items-center gap-1.5";
+            } else {
+                icon.textContent = "🎵";
+                label.textContent = "Backsound Semangat: OFF";
+                btn.className = "px-3 py-0.5 text-xs font-mono-code rounded-full bg-slate-800 text-violet-300 border border-violet-500/40 hover:bg-violet-500/20 transition flex items-center gap-1.5";
+            }
+        }
+
+        async function toggleBGM() {
+            bgmEnabled = !bgmEnabled;
+            updateBGMButtonUI();
+
+            if (bgmEnabled) {
+                await ensureAudio();
+            }
+        }
+
+        async function playSoundEffect(type, index = 0) {
+            const ready = await ensureAudio();
+            if (!audioEnabled || !ready) return;
+
+            const now = Tone.now();
+            if (type === 'add') {
+                const note = pentatonicNotes[index % pentatonicNotes.length];
+                popSynth.triggerAttackRelease(note, "16n", now);
+            } else if (type === 'collision') {
+                chordSynth.triggerAttackRelease(["C4", "E4", "G4", "B4", "D5"], "4n", now);
+            } else if (type === 'reset') {
+                popSynth.triggerAttackRelease("G3", "16n", now);
+            }
+        }
+
+        function toggleAudio() {
+            audioEnabled = !audioEnabled;
+            const btn = document.getElementById('audio-btn');
+            const icon = document.getElementById('audio-icon');
+            const label = document.getElementById('audio-label');
+
+            if (audioEnabled) {
+                icon.textContent = "🔊";
+                label.textContent = "Suara Sintetis: AKTIF";
+                btn.className = "px-3 py-0.5 text-xs font-mono-code rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 hover:bg-emerald-500/30 transition flex items-center gap-1.5";
+                ensureAudio();
+            } else {
+                icon.textContent = "🔇";
+                label.textContent = "Suara Sintetis: MATI";
+                btn.className = "px-3 py-0.5 text-xs font-mono-code rounded-full bg-slate-800 text-slate-400 border border-slate-700 hover:bg-slate-700 transition flex items-center gap-1.5";
+            }
+        }
+
+        // --- 2. STATE & DATA KALENDER ---
+        const months = [
+            { name: "Jan", days: 31 }, { name: "Feb", days: 28 }, { name: "Mar", days: 31 },
+            { name: "Apr", days: 30 }, { name: "Mei", days: 31 }, { name: "Jun", days: 30 },
+            { name: "Jul", days: 31 }, { name: "Agu", days: 31 }, { name: "Sep", days: 30 },
+            { name: "Okt", days: 31 }, { name: "Nov", days: 30 }, { name: "Des", days: 31 }
+        ];
+
+        const avatarEmojis = ["🧑🏽‍💻", "👩🏻‍🎨", "🧑🏾‍🔬", "👩🏽‍🚀", "🧑🏻‍🎓", "👩🏾‍💼", "🧑🏼‍🎤", "👩🏻‍⚕️", "🧑🏽‍🍳", "👩🏼‍🏫"];
+
+        let roomPeople = [];
+        let simMode = "random"; // "random" | "locked"
+        let lockedPairs = [{ a: 7, b: 29 }]; // Daftar pasangan orang yang dikunci kembar
+
+        function dayIndexToString(dayIdx) {
+            let rem = dayIdx;
+            for (let m = 0; m < months.length; m++) {
+                if (rem < months[m].days) {
+                    return `${rem + 1} ${months[m].name}`;
+                }
+                rem -= months[m].days;
+            }
+            return "1 Jan";
+        }
+
+        function getUniqueDayIndex(excludedSet) {
+            if (excludedSet.size >= 365) return Math.floor(Math.random() * 365);
+            let candidate;
+            do {
+                candidate = Math.floor(Math.random() * 365);
+            } while (excludedSet.has(candidate));
+            return candidate;
+        }
+
+        function handleSimModeChange() {
+            simMode = document.getElementById('sim-mode-select').value;
+            const lockedBox = document.getElementById('locked-target-box');
+            if (simMode === 'locked') {
+                lockedBox.classList.remove('hidden');
+                renderLockedPairsUI();
+                resetRoom();
+            } else {
+                lockedBox.classList.add('hidden');
+                resetRoom();
+            }
+        }
+
+        function onLockedPairCountChange() {
+            let count = parseInt(document.getElementById('locked-pair-count').value, 10);
+            if (isNaN(count) || count < 1) count = 1;
+            if (count > 10) count = 10;
+            document.getElementById('locked-pair-count').value = count;
+
+            const usedIds = new Set();
+            lockedPairs.forEach(p => {
+                usedIds.add(p.a);
+                usedIds.add(p.b);
+            });
+
+            while (lockedPairs.length < count) {
+                let a = 1;
+                while (usedIds.has(a) && a < 99) a++;
+                usedIds.add(a);
+                let b = a + 1;
+                while (usedIds.has(b) && b < 100) b++;
+                usedIds.add(b);
+                lockedPairs.push({ a, b });
+            }
+            if (lockedPairs.length > count) {
+                lockedPairs = lockedPairs.slice(0, count);
+            }
+
+            renderLockedPairsUI();
+            resetRoom();
+        }
+
+        function updateLockedPairValue(index, field, rawVal) {
+            let val = parseInt(rawVal, 10);
+            if (isNaN(val) || val < 1) val = 1;
+            if (val > 100) val = 100;
+            lockedPairs[index][field] = val;
+            if (lockedPairs[index].a === lockedPairs[index].b) {
+                lockedPairs[index].b = val < 100 ? val + 1 : val - 1;
+            }
+            renderLockedPairsUI();
+            resetRoom();
+        }
+
+        function randomizeLockedPairs() {
+            const count = lockedPairs.length;
+            const pool = Array.from({ length: 50 }, (_, i) => i + 1);
+            for (let i = pool.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [pool[i], pool[j]] = [pool[j], pool[i]];
+            }
+            lockedPairs = [];
+            for (let i = 0; i < count; i++) {
+                const first = pool[i * 2];
+                const second = pool[i * 2 + 1];
+                lockedPairs.push({
+                    a: Math.min(first, second),
+                    b: Math.max(first, second)
+                });
+            }
+            renderLockedPairsUI();
+            resetRoom();
+        }
+
+        function renderLockedPairsUI() {
+            const list = document.getElementById('locked-pairs-list');
+            if (!list) return;
+            list.innerHTML = '';
+
+            lockedPairs.forEach((pair, idx) => {
+                const row = document.createElement('div');
+                row.className = "flex items-center gap-1.5 text-[11px] bg-slate-950/70 px-2 py-1 rounded-lg border border-slate-800";
+                row.innerHTML = `
+                    <span class="font-mono-code text-amber-400 font-bold w-6">#${idx + 1}:</span>
+                    <span class="text-slate-400">Org</span>
+                    <input type="number" min="1" max="100" value="${pair.a}" onchange="updateLockedPairValue(${idx}, 'a', this.value)" class="w-12 bg-slate-900 border border-amber-500/40 rounded px-1 py-0.5 text-xs font-mono-code font-bold text-amber-300 text-center focus:outline-none">
+                    <span class="text-amber-400 font-bold">=</span>
+                    <span class="text-slate-400">Org</span>
+                    <input type="number" min="1" max="100" value="${pair.b}" onchange="updateLockedPairValue(${idx}, 'b', this.value)" class="w-12 bg-slate-900 border border-amber-500/40 rounded px-1 py-0.5 text-xs font-mono-code font-bold text-amber-300 text-center focus:outline-none">
+                `;
+                list.appendChild(row);
+            });
+        }
+
+        function generateBirthdayForOrder(orderNumber) {
+            if (simMode === 'random') {
+                return Math.floor(Math.random() * 365);
+            }
+
+            // Mode Terkunci Multi-Pasang: seluruh orang non-target mendapat tanggal unik
+            const usedDays = new Set(roomPeople.map(p => p.dayIndex));
+            const reservedDays = new Set(usedDays);
+
+            // Tentukan apakah orderNumber termasuk dalam salah satu pasangan terkunci
+            for (let i = 0; i < lockedPairs.length; i++) {
+                const pair = lockedPairs[i];
+                if (orderNumber === pair.a || orderNumber === pair.b) {
+                    const partnerId = orderNumber === pair.a ? pair.b : pair.a;
+                    const partnerInRoom = roomPeople.find(p => p.id === partnerId);
+                    if (partnerInRoom) {
+                        return partnerInRoom.dayIndex;
+                    }
+                    return getUniqueDayIndex(reservedDays);
+                }
+            }
+
+            return getUniqueDayIndex(reservedDays);
+        }
+
+        // --- 3. LOGIKA INTERAKSI RUANGAN ---
+        function addPerson(withSound = true) {
+            if (roomPeople.length >= 100) return;
+
+            const orderNumber = roomPeople.length + 1;
+            const dayIndex = generateBirthdayForOrder(orderNumber);
+            const dateStr = dayIndexToString(dayIndex);
+            const emoji = avatarEmojis[(orderNumber - 1) % avatarEmojis.length];
+
+            const existingMatches = roomPeople.filter(p => p.dayIndex === dayIndex);
+
+            roomPeople.push({
+                id: orderNumber,
+                dayIndex,
+                dateStr,
+                emoji
+            });
+
+            if (withSound) {
+                if (existingMatches.length > 0) {
+                    playSoundEffect('collision');
+                } else {
+                    playSoundEffect('add', orderNumber - 1);
+                }
+            }
+
+            updateAllViews();
+        }
+
+        function setRoomPopulation(targetCount) {
+            const target = Math.max(0, Math.min(100, parseInt(targetCount, 10) || 0));
+
+            if (target < roomPeople.length) {
+                roomPeople = roomPeople.slice(0, target);
+                updateAllViews();
+                return;
+            }
+
+            const prevCollisions = findCollisions().totalMatchingPeople;
+            while (roomPeople.length < target) {
+                addPerson(false);
+            }
+            const newCollisions = findCollisions().totalMatchingPeople;
+
+            if (target > 0) {
+                if (newCollisions > prevCollisions) {
+                    playSoundEffect('collision');
+                } else {
+                    playSoundEffect('add', target - 1);
+                }
+            }
+        }
+
+        function autoFillToCollision() {
+            resetRoom(false);
+
+            const stepInterval = setInterval(() => {
+                if (roomPeople.length >= 100) {
+                    clearInterval(stepInterval);
+                    return;
+                }
+
+                addPerson(true);
+                const collisions = findCollisions();
+
+                if (simMode === 'locked') {
+                    // Pastikan semua pasangan terkunci yang diatur sudah masuk dan berpasangan
+                    const allPairsMatched = lockedPairs.every(pair =>
+                        roomPeople.some(p => p.id === pair.a) &&
+                        roomPeople.some(p => p.id === pair.b)
+                    );
+                    if (allPairsMatched) {
+                        clearInterval(stepInterval);
+                    }
+                } else if (collisions.groups.length > 0) {
+                    clearInterval(stepInterval);
+                }
+            }, 95);
+        }
+
+        function resetRoom(withSound = true) {
+            roomPeople = [];
+            if (withSound) playSoundEffect('reset');
+            updateAllViews();
+        }
+
+        // --- 4. PERHITUNGAN PROBABILITAS & DETEKSI KEMBAR ---
+        function calculateTheoreticalProb(n) {
+            if (n <= 1) return 0;
+            if (n > 365) return 100;
+
+            let probUnique = 1;
+            for (let i = 0; i < n; i++) {
+                probUnique *= (365 - i) / 365;
+            }
+            return (1 - probUnique) * 100;
+        }
+
+        function findCollisions() {
+            const mapByDay = new Map();
+            roomPeople.forEach(person => {
+                if (!mapByDay.has(person.dayIndex)) {
+                    mapByDay.set(person.dayIndex, []);
+                }
+                mapByDay.get(person.dayIndex).push(person);
+            });
+
+            const groups = [];
+            let totalMatchingPeople = 0;
+            const twinMap = new Map(); // id orang -> array id kembarannya
+
+            mapByDay.forEach((peopleList, dayIndex) => {
+                if (peopleList.length > 1) {
+                    groups.push({
+                        dayIndex,
+                        dateStr: peopleList[0].dateStr,
+                        people: peopleList
+                    });
+                    totalMatchingPeople += peopleList.length;
+
+                    peopleList.forEach(p => {
+                        const others = peopleList.filter(o => o.id !== p.id).map(o => o.id);
+                        twinMap.set(p.id, others);
+                    });
+                }
+            });
+
+            return { groups, totalMatchingPeople, twinMap };
+        }
+
+        // --- 5. PEMBARUAN TAMPILAN ---
+        function updateAllViews() {
+            const n = roomPeople.length;
+            const theoreticalProb = calculateTheoreticalProb(n);
+            const totalPairs = (n * (n - 1)) / 2;
+            const { groups, twinMap } = findCollisions();
+
+            // Update Counter & Slider
+            document.getElementById('people-count-display').textContent = n;
+            document.getElementById('people-slider').value = n;
+            document.getElementById('slider-prob-preview').textContent = `Peluang Teoritis: ${theoreticalProb.toFixed(1)}%`;
+
+            // Update Metrik
+            document.getElementById('metric-theoretical').textContent = `${theoreticalProb.toFixed(2)}%`;
+            document.getElementById('metric-pairs').textContent = totalPairs.toLocaleString('id-ID');
+            document.getElementById('mc-n-label').textContent = n > 0 ? n : 23;
+
+            // Update Banner Status
+            const banner = document.getElementById('status-banner');
+            const statusIcon = document.getElementById('status-icon');
+            const statusText = document.getElementById('status-text');
+            const badge = document.getElementById('pair-counter-badge');
+
+            if (n === 0) {
+                banner.className = "w-full bg-slate-900/90 border border-slate-700/80 rounded-xl p-3.5 mb-4 flex items-center justify-between gap-3 transition-all duration-300";
+                statusIcon.textContent = "🎂";
+                const pairsSummary = lockedPairs.map(p => `#${p.a}=#${p.b}`).join(', ');
+                statusText.innerHTML = simMode === 'locked'
+                    ? `Mode Terkunci aktif: Dikunci <strong>${lockedPairs.length} pasang</strong> tanggal kembar (${pairsSummary}).`
+                    : `Klik <strong>Tambah 1 Orang</strong> atau geser slider untuk mulai mengundang tamu ke ruangan!`;
+                badge.classList.add('hidden');
+            } else if (groups.length > 0) {
+                banner.className = "w-full bg-rose-950/60 border border-rose-500/70 rounded-xl p-3.5 mb-4 flex items-center justify-between gap-3 collision-pulse transition-all duration-300";
+                statusIcon.textContent = "🎉";
+                const firstMatch = groups[0];
+                const idsText = firstMatch.people.map(p => `#${p.id}`).join(' & ');
+                statusText.innerHTML = `<strong class="text-rose-300">TANGGAL KEMBAR DITEMUKAN!</strong> Orang ${idsText} sama-sama lahir pada <strong class="text-amber-300">${firstMatch.dateStr}</strong> (saat populasi ${n} orang).`;
+                badge.textContent = `${groups.length} Tanggal Kembar`;
+                badge.classList.remove('hidden');
+            } else {
+                banner.className = "w-full bg-slate-900/90 border border-violet-500/40 rounded-xl p-3.5 mb-4 flex items-center justify-between gap-3 transition-all duration-300";
+                statusIcon.textContent = "🔍";
+                statusText.innerHTML = `Belum ada tanggal ulang tahun yang sama di antara <strong>${n} orang</strong> (${totalPairs} pasang dibandingkan).`;
+                badge.classList.add('hidden');
+            }
+
+            // Render Grid Avatar
+            renderRoomGrid(twinMap);
+
+            // Render Grafik D3
+            renderParadoxChart(n, theoreticalProb);
+        }
+
+        // --- 5B. PANGGUNG VISUALISASI 3D (THREE.JS) ---
+        let scene3D, camera3D, renderer3D, arenaGroup, beamsGroup;
+        let camYaw = 0.4, camPitch = 0.52, camDist = 18;
+        let isDragging3D = false, prevPointer = { x: 0, y: 0 };
+        let personMeshes3D = [];
+
+        const outfitColors = [0x8b5cf6, 0x06b6d4, 0x10b981, 0x3b82f6, 0xec4899, 0x6366f1, 0x14b8a6, 0xa855f7];
+        const skinTones = [0xffdbac, 0xf1c27d, 0xe0ac69, 0xc68642, 0x8d5524];
+        const hairColors = [0x1e1b18, 0x3b2f2f, 0x6f4e37, 0xb45309, 0x312e81];
+
+        function init3DStage() {
+            const container = document.getElementById('three-stage');
+            if (!container || typeof THREE === 'undefined') return;
+
+            scene3D = new THREE.Scene();
+            scene3D.fog = new THREE.FogExp2(0x050814, 0.022);
+
+            const w = container.clientWidth || 600;
+            const h = container.clientHeight || 360;
+            camera3D = new THREE.PerspectiveCamera(46, w / h, 0.1, 200);
+
+            renderer3D = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+            renderer3D.setSize(w, h);
+            renderer3D.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+            container.innerHTML = '';
+            container.appendChild(renderer3D.domElement);
+
+            // Pencahayaan 3D
+            const ambient = new THREE.AmbientLight(0xd8b4fe, 0.95);
+            scene3D.add(ambient);
+
+            const dirLight = new THREE.DirectionalLight(0xffffff, 1.2);
+            dirLight.position.set(12, 24, 15);
+            scene3D.add(dirLight);
+
+            const rimLight = new THREE.PointLight(0xec4899, 1.6, 45);
+            rimLight.position.set(-10, 9, -10);
+            scene3D.add(rimLight);
+
+            // Lantai Arena Hologram
+            const floorGeo = new THREE.CylinderGeometry(11.5, 12, 0.4, 48);
+            const floorMat = new THREE.MeshStandardMaterial({
+                color: 0x0f172a,
+                metalness: 0.7,
+                roughness: 0.25
+            });
+            const floor = new THREE.Mesh(floorGeo, floorMat);
+            floor.position.y = -0.2;
+            scene3D.add(floor);
+
+            const gridHelper = new THREE.PolarGridHelper(11.4, 16, 6, 48, 0x6366f1, 0x1e293b);
+            gridHelper.position.y = 0.02;
+            scene3D.add(gridHelper);
+
+            arenaGroup = new THREE.Group();
+            beamsGroup = new THREE.Group();
+            scene3D.add(arenaGroup);
+            scene3D.add(beamsGroup);
+
+            // Kontrol Orbit Kamera Mouse & Touch
+            const dom = renderer3D.domElement;
+            dom.addEventListener('pointerdown', (e) => {
+                isDragging3D = true;
+                prevPointer = { x: e.clientX, y: e.clientY };
+            });
+            window.addEventListener('pointerup', () => isDragging3D = false);
+            window.addEventListener('pointermove', (e) => {
+                if (!isDragging3D) return;
+                camYaw -= (e.clientX - prevPointer.x) * 0.008;
+                camPitch = Math.max(0.18, Math.min(1.35, camPitch + (e.clientY - prevPointer.y) * 0.008));
+                prevPointer = { x: e.clientX, y: e.clientY };
+            });
+            dom.addEventListener('wheel', (e) => {
+                e.preventDefault();
+                camDist = Math.max(7, Math.min(30, camDist + e.deltaY * 0.01));
+            }, { passive: false });
+
+            animate3D();
+        }
+
+        function resetCamera3D() {
+            camYaw = 0.4;
+            camPitch = 0.52;
+            camDist = 18;
+        }
+
+        function createLabelSprite(person, twins, isLockedTarget) {
+            const canvas = document.createElement('canvas');
+            canvas.width = 256;
+            canvas.height = 110;
+            const ctx = canvas.getContext('2d');
+
+            const isTwin = twins && twins.length > 0;
+            ctx.fillStyle = isTwin ? 'rgba(136, 19, 55, 0.94)' : 'rgba(15, 23, 42, 0.9)';
+            ctx.strokeStyle = isTwin ? '#fb7185' : (isLockedTarget ? '#fbbf24' : '#475569');
+            ctx.lineWidth = 4;
+
+            ctx.beginPath();
+            ctx.roundRect(8, 8, 240, 94, 18);
+            ctx.fill();
+            ctx.stroke();
+
+            ctx.textAlign = 'center';
+            ctx.fillStyle = isTwin ? '#fde047' : '#f8fafc';
+            ctx.font = 'bold 26px sans-serif';
+            ctx.fillText(`#${person.id} • ${person.dateStr}`, 128, 46);
+
+            ctx.fillStyle = isTwin ? '#fecdd3' : '#94a3b8';
+            ctx.font = 'bold 20px monospace';
+            const subLabel = isTwin ? `🎂 Kembar #${twins.join(', #')}` : `Orang ke-${person.id}`;
+            ctx.fillText(subLabel, 128, 82);
+
+            const texture = new THREE.CanvasTexture(canvas);
+            const mat = new THREE.SpriteMaterial({ map: texture, transparent: true });
+            const sprite = new THREE.Sprite(mat);
+            sprite.scale.set(2.3, 1.0, 1);
+            return sprite;
+        }
+
+        function buildDetailedAvatar3D(idx, isTwin, isLockedTarget) {
+            const charGroup = new THREE.Group();
+
+            const outfitColor = isTwin ? 0xf43f5e : (isLockedTarget ? 0xf59e0b : outfitColors[idx % outfitColors.length]);
+            const skinColor = skinTones[idx % skinTones.length];
+            const hairColor = hairColors[idx % hairColors.length];
+
+            const outfitMat = new THREE.MeshStandardMaterial({ color: outfitColor, roughness: 0.4, metalness: 0.15 });
+            const skinMat = new THREE.MeshStandardMaterial({ color: skinColor, roughness: 0.55 });
+            const hairMat = new THREE.MeshStandardMaterial({ color: hairColor, roughness: 0.7 });
+            const shoeMat = new THREE.MeshStandardMaterial({ color: 0x1e293b, roughness: 0.5 });
+
+            // 1. Alas cincin hologram bawah
+            const ringGeo = new THREE.RingGeometry(0.48, 0.65, 28);
+            const ringMat = new THREE.MeshBasicMaterial({
+                color: isTwin ? 0xfbbf24 : outfitColor,
+                side: THREE.DoubleSide
+            });
+            const ring = new THREE.Mesh(ringGeo, ringMat);
+            ring.rotation.x = -Math.PI / 2;
+            ring.position.y = 0.03;
+            charGroup.add(ring);
+
+            // 2. Sepatu & Kaki (Kiri & Kanan)
+            const legGeo = new THREE.CylinderGeometry(0.08, 0.08, 0.34, 12);
+            const shoeGeo = new THREE.BoxGeometry(0.18, 0.11, 0.26);
+
+            [-0.13, 0.13].forEach(xPos => {
+                const leg = new THREE.Mesh(legGeo, shoeMat);
+                leg.position.set(xPos, 0.22, 0);
+                charGroup.add(leg);
+
+                const shoe = new THREE.Mesh(shoeGeo, new THREE.MeshStandardMaterial({ color: 0xf8fafc, roughness: 0.3 }));
+                shoe.position.set(xPos, 0.07, 0.04);
+                charGroup.add(shoe);
+            });
+
+            // 3. Badan / Baju (Capsule-like Rounded Torso + Kerah)
+            const torsoGeo = new THREE.CylinderGeometry(0.24, 0.31, 0.62, 20);
+            const torso = new THREE.Mesh(torsoGeo, outfitMat);
+            torso.position.y = 0.66;
+            charGroup.add(torso);
+
+            const collarGeo = new THREE.TorusGeometry(0.16, 0.04, 10, 20);
+            const collar = new THREE.Mesh(collarGeo, new THREE.MeshStandardMaterial({ color: 0xffffff }));
+            collar.rotation.x = Math.PI / 2;
+            collar.position.y = 0.97;
+            charGroup.add(collar);
+
+            // 4. Lengan Kiri & Kanan (Bisa beranimasi melambai)
+            const armGeo = new THREE.CylinderGeometry(0.065, 0.065, 0.44, 12);
+            const handGeo = new THREE.SphereGeometry(0.075, 12, 12);
+
+            const leftArmPivot = new THREE.Group();
+            leftArmPivot.position.set(-0.31, 0.9, 0);
+            const leftArm = new THREE.Mesh(armGeo, outfitMat);
+            leftArm.position.y = -0.18;
+            const leftHand = new THREE.Mesh(handGeo, skinMat);
+            leftHand.position.y = -0.41;
+            leftArmPivot.add(leftArm, leftHand);
+            leftArmPivot.rotation.z = 0.22;
+            charGroup.add(leftArmPivot);
+
+            const rightArmPivot = new THREE.Group();
+            rightArmPivot.position.set(0.31, 0.9, 0);
+            const rightArm = new THREE.Mesh(armGeo, outfitMat);
+            rightArm.position.y = -0.18;
+            const rightHand = new THREE.Mesh(handGeo, skinMat);
+            rightHand.position.y = -0.41;
+            rightArmPivot.add(rightArm, rightHand);
+            rightArmPivot.rotation.z = isTwin ? -2.4 : -0.22;
+            charGroup.add(rightArmPivot);
+
+            // 5. Kepala 3D + Telinga + Wajah Lucu
+            const headGroup = new THREE.Group();
+            headGroup.position.y = 1.28;
+
+            const head = new THREE.Mesh(new THREE.SphereGeometry(0.31, 24, 24), skinMat);
+            headGroup.add(head);
+
+            // Telinga
+            const earGeo = new THREE.SphereGeometry(0.07, 12, 12);
+            const leftEar = new THREE.Mesh(earGeo, skinMat);
+            leftEar.position.set(-0.3, -0.02, 0);
+            const rightEar = new THREE.Mesh(earGeo, skinMat);
+            rightEar.position.set(0.3, -0.02, 0);
+            headGroup.add(leftEar, rightEar);
+
+            // Mata Berbinar & Pipi Merona
+            const eyeGeo = new THREE.SphereGeometry(0.042, 12, 12);
+            const eyeMat = new THREE.MeshBasicMaterial({ color: 0x0f172a });
+            const glintGeo = new THREE.SphereGeometry(0.015, 8, 8);
+            const glintMat = new THREE.MeshBasicMaterial({ color: 0xffffff });
+
+            [-0.105, 0.105].forEach(ex => {
+                const eye = new THREE.Mesh(eyeGeo, eyeMat);
+                eye.position.set(ex, 0.03, 0.28);
+                const glint = new THREE.Mesh(glintGeo, glintMat);
+                glint.position.set(ex + 0.014, 0.045, 0.315);
+                headGroup.add(eye, glint);
+            });
+
+            // Pipi merona (Blush)
+            const blushGeo = new THREE.SphereGeometry(0.045, 10, 10);
+            const blushMat = new THREE.MeshBasicMaterial({ color: 0xfb7185, transparent: true, opacity: 0.55 });
+            [-0.17, 0.17].forEach(bx => {
+                const blush = new THREE.Mesh(blushGeo, blushMat);
+                blush.scale.set(1.2, 0.7, 0.4);
+                blush.position.set(bx, -0.04, 0.26);
+                headGroup.add(blush);
+            });
+
+            // Mulut tersenyum
+            const smileGeo = new THREE.TorusGeometry(0.065, 0.016, 8, 16, Math.PI);
+            const smile = new THREE.Mesh(smileGeo, eyeMat);
+            smile.rotation.x = Math.PI;
+            smile.position.set(0, -0.055, 0.295);
+            headGroup.add(smile);
+
+            // 6. Gaya Rambut Bervariasi / Topi Pesta Ulang Tahun jika Kembar
+            const hairTop = new THREE.Mesh(
+                new THREE.SphereGeometry(0.325, 24, 18, 0, Math.PI * 2, 0, Math.PI * 0.55),
+                hairMat
+            );
+            hairTop.rotation.x = -0.22;
+            headGroup.add(hairTop);
+
+            if (idx % 3 === 1) {
+                // Model Cepol / Bun di atas
+                const bun = new THREE.Mesh(new THREE.SphereGeometry(0.13, 14, 14), hairMat);
+                bun.position.set(0, 0.34, -0.08);
+                headGroup.add(bun);
+            } else if (idx % 3 === 2) {
+                // Model Ponytail / Jambul
+                const quiff = new THREE.Mesh(new THREE.ConeGeometry(0.12, 0.22, 12), hairMat);
+                quiff.position.set(0, 0.34, 0.1);
+                quiff.rotation.x = 0.4;
+                headGroup.add(quiff);
+            }
+
+            if (isTwin) {
+                // Topi Kerucut Pesta Ulang Tahun + Pom-pom Emas
+                const partyHat = new THREE.Mesh(
+                    new THREE.ConeGeometry(0.16, 0.36, 16),
+                    new THREE.MeshStandardMaterial({ color: 0xfbbf24, emissive: 0xd97706, emissiveIntensity: 0.3 })
+                );
+                partyHat.position.set(0, 0.44, 0);
+                const pomPom = new THREE.Mesh(
+                    new THREE.SphereGeometry(0.055, 12, 12),
+                    new THREE.MeshBasicMaterial({ color: 0xf43f5e })
+                );
+                pomPom.position.set(0, 0.63, 0);
+                headGroup.add(partyHat, pomPom);
+            }
+
+            charGroup.add(headGroup);
+
+            return {
+                group: charGroup,
+                leftArmPivot,
+                rightArmPivot,
+                headGroup
+            };
+        }
+
+        function renderRoomGrid(twinMap) {
+            if (!arenaGroup) return;
+
+            while (arenaGroup.children.length > 0) arenaGroup.remove(arenaGroup.children[0]);
+            while (beamsGroup.children.length > 0) beamsGroup.remove(beamsGroup.children[0]);
+            personMeshes3D = [];
+
+            const total = roomPeople.length;
+            if (total === 0) return;
+
+            const coordsMap = new Map();
+
+            roomPeople.forEach((person, idx) => {
+                const twins = twinMap.get(person.id);
+                const isTwin = twins && twins.length > 0;
+                const isLockedTarget = simMode === 'locked' && lockedPairs.some(p => p.a === person.id || p.b === person.id);
+
+                // Tata letak spiral phyllotaxis yang rapi di atas panggung 3D
+                const goldenAngle = idx * 2.39996323;
+                const radius = total === 1 ? 0 : Math.min(10.2, 1.38 * Math.sqrt(idx + 0.6));
+                const x = Math.cos(goldenAngle) * radius;
+                const z = Math.sin(goldenAngle) * radius;
+                coordsMap.set(person.id, new THREE.Vector3(x, 1.1, z));
+
+                const avatarParts = buildDetailedAvatar3D(idx, isTwin, isLockedTarget);
+                const charGroup = avatarParts.group;
+                charGroup.position.set(x, 0, z);
+
+                // Hadapkan karakter sedikit ke arah depan/kamera agar wajah terlihat jelas
+                charGroup.rotation.y = Math.atan2(x, z) * 0.25;
+
+                // Label Keterangan tepat di bawah karakter 3D (menghadap kamera)
+                const labelSprite = createLabelSprite(person, twins, isLockedTarget);
+                labelSprite.position.set(0, -0.35, 0.58);
+                charGroup.add(labelSprite);
+
+                arenaGroup.add(charGroup);
+                personMeshes3D.push({
+                    ...avatarParts,
+                    isTwin,
+                    phase: idx * 0.6
+                });
+            });
+
+            // Buat sinar laser penghubung 3D antar pasangan ulang tahun kembar
+            const drawnPairs = new Set();
+            twinMap.forEach((twins, idA) => {
+                twins.forEach(idB => {
+                    const pairKey = idA < idB ? `${idA}-${idB}` : `${idB}-${idA}`;
+                    if (!drawnPairs.has(pairKey)) {
+                        drawnPairs.add(pairKey);
+                        const pA = coordsMap.get(idA);
+                        const pB = coordsMap.get(idB);
+                        if (pA && pB) {
+                            const mid = pA.clone().add(pB).multiplyScalar(0.5);
+                            mid.y += 2.6 + pA.distanceTo(pB) * 0.14;
+                            const curve = new THREE.QuadraticBezierCurve3(pA.clone().setY(1.3), mid, pB.clone().setY(1.3));
+                            const tubeGeo = new THREE.TubeGeometry(curve, 24, 0.06, 8, false);
+                            const tubeMat = new THREE.MeshBasicMaterial({ color: 0xfbbf24 });
+                            beamsGroup.add(new THREE.Mesh(tubeGeo, tubeMat));
+                        }
+                    }
+                });
+            });
+        }
+
+        function animate3D() {
+            requestAnimationFrame(animate3D);
+            if (!renderer3D || !scene3D || !camera3D) return;
+
+            const t = Date.now() * 0.004;
+
+            // Animasi karakter: melambaikan tangan, mengangguk, dan melompat jika kembar
+            personMeshes3D.forEach(item => {
+                if (item.isTwin) {
+                    const hop = Math.abs(Math.sin(t * 1.4 + item.phase)) * 0.55;
+                    item.group.position.y = hop;
+                    item.leftArmPivot.rotation.z = 2.1 + Math.sin(t * 3 + item.phase) * 0.45;
+                    item.rightArmPivot.rotation.z = -2.1 - Math.sin(t * 3 + item.phase) * 0.45;
+                    item.headGroup.rotation.z = Math.sin(t * 2 + item.phase) * 0.18;
+                } else {
+                    item.group.position.y = 0;
+                    item.leftArmPivot.rotation.z = 0.22 + Math.sin(t * 0.8 + item.phase) * 0.08;
+                    item.rightArmPivot.rotation.z = -0.22 - Math.sin(t * 0.8 + item.phase) * 0.08;
+                    item.headGroup.rotation.y = Math.sin(t * 0.5 + item.phase) * 0.12;
+                }
+            });
+
+            if (beamsGroup && beamsGroup.children.length > 0) {
+                beamsGroup.rotation.y = Math.sin(t * 0.35) * 0.03;
+            }
+
+            camera3D.position.x = camDist * Math.sin(camPitch) * Math.sin(camYaw);
+            camera3D.position.y = camDist * Math.cos(camPitch);
+            camera3D.position.z = camDist * Math.sin(camPitch) * Math.cos(camYaw);
+            camera3D.lookAt(0, 1.0, 0);
+
+            renderer3D.render(scene3D, camera3D);
+        }
+
+        // --- 6. SIMULASI MONTE CARLO 1.000 RUANGAN ---
+        function runMonteCarloRooms(trials = 1000) {
+            const n = roomPeople.length > 0 ? roomPeople.length : 23;
+            let collisionCount = 0;
+
+            for (let t = 0; t < trials; t++) {
+                const seen = new Set();
+                let hasCollision = false;
+                for (let i = 0; i < n; i++) {
+                    const bday = Math.floor(Math.random() * 365);
+                    if (seen.has(bday)) {
+                        hasCollision = true;
+                        break;
+                    }
+                    seen.add(bday);
+                }
+                if (hasCollision) collisionCount++;
+            }
+
+            const rate = (collisionCount / trials) * 100;
+            const theoretical = calculateTheoreticalProb(n);
+
+            document.getElementById('mc-result-card').classList.remove('hidden');
+            document.getElementById('mc-tested-n').textContent = n;
+            document.getElementById('mc-win-rate').textContent = `${rate.toFixed(1)}%`;
+            document.getElementById('mc-bar').style.width = `${rate}%`;
+            document.getElementById('mc-summary').innerHTML =
+                `Dari <strong>${trials.toLocaleString('id-ID')}</strong> ruangan dengan <strong>${n} orang</strong>, ditemukan <strong class="text-emerald-400">${collisionCount} ruangan</strong> yang memiliki minimal 1 pasangan tanggal lahir kembar (Teoritis: <span class="font-mono-code text-fuchsia-300">${theoretical.toFixed(1)}%</span>).`;
+        }
+
+        // --- 7. VISUALISASI KURVA 3D (THREE.JS) + LABEL PERSENTASE & ZOOM ---
+        let chartScene3D, chartCamera3D, chartRenderer3D;
+        let chartActiveMarker, chartActiveBeam, chartActiveLabelSprite, chartThresholdMarker;
+        let isChart3DInitialized = false;
+        let chartYaw = 0.22, chartPitch = 0.25, chartDist = 11.2;
+        let isDraggingChart3D = false, prevChartPointer = { x: 0, y: 0 };
+
+        function createChartTextSprite(text, bgColor, borderColor, textColor, scaleW = 2.3, scaleH = 0.68) {
+            const canvas = document.createElement('canvas');
+            canvas.width = 420;
+            canvas.height = 120;
+            const ctx = canvas.getContext('2d');
+
+            ctx.fillStyle = bgColor;
+            ctx.strokeStyle = borderColor;
+            ctx.lineWidth = 6;
+
+            ctx.beginPath();
+            ctx.roundRect(10, 10, 400, 100, 22);
+            ctx.fill();
+            ctx.stroke();
+
+            ctx.textAlign = 'center';
+            ctx.textBaseline = 'middle';
+            ctx.fillStyle = textColor;
+            ctx.font = 'bold 42px monospace';
+            ctx.fillText(text, 210, 62);
+
+            const texture = new THREE.CanvasTexture(canvas);
+            texture.minFilter = THREE.LinearFilter;
+            texture.magFilter = THREE.LinearFilter;
+            const mat = new THREE.SpriteMaterial({ map: texture, transparent: true, depthTest: false });
+            const sprite = new THREE.Sprite(mat);
+            sprite.scale.set(scaleW, scaleH, 1);
+            return sprite;
+        }
+
+        function zoomChart3D(delta) {
+            chartDist = Math.max(5.5, Math.min(20, chartDist + delta));
+        }
+
+        function resetChartCamera3D() {
+            chartYaw = 0.22;
+            chartPitch = 0.25;
+            chartDist = 11.2;
+        }
+
+        function initChart3D() {
+            const container = document.getElementById('paradox-chart');
+            if (!container || typeof THREE === 'undefined') return;
+
+            chartScene3D = new THREE.Scene();
+            const w = container.clientWidth || 380;
+            const h = container.clientHeight || 224;
+
+            chartCamera3D = new THREE.PerspectiveCamera(42, w / h, 0.1, 100);
+            chartRenderer3D = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+            chartRenderer3D.setSize(w, h);
+            chartRenderer3D.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+
+            container.innerHTML = '';
+            container.appendChild(chartRenderer3D.domElement);
+
+            // Pencahayaan Grafik 3D
+            chartScene3D.add(new THREE.AmbientLight(0xe9d5ff, 0.9));
+            const dirLight = new THREE.DirectionalLight(0xffffff, 1.3);
+            dirLight.position.set(6, 12, 8);
+            chartScene3D.add(dirLight);
+
+            // Grid Lantai & Dinding Belakang Hologram
+            const gridFloor = new THREE.GridHelper(10, 10, 0x475569, 0x1e293b);
+            gridFloor.position.set(0, -2.2, 0);
+            chartScene3D.add(gridFloor);
+
+            // Skala Persentase Vertikal (0%, 25%, 50%, 75%, 100%) di Sisi Kiri Kurva
+            const pctLevels = [0, 25, 50, 75, 100];
+            pctLevels.forEach(pct => {
+                const yPos = ((pct / 100) - 0.5) * 4.4;
+                const tickGeo = new THREE.BufferGeometry().setFromPoints([
+                    new THREE.Vector3(-4.85, yPos, 0),
+                    new THREE.Vector3(-4.55, yPos, 0)
+                ]);
+                const tickLine = new THREE.Line(
+                    tickGeo,
+                    new THREE.LineBasicMaterial({ color: pct === 50 ? 0xfbbf24 : 0x94a3b8, transparent: true, opacity: 0.85 })
+                );
+                chartScene3D.add(tickLine);
+
+                const pctSprite = createChartTextSprite(
+                    `${pct}%`,
+                    'rgba(15, 23, 42, 0.95)',
+                    pct === 50 ? '#fbbf24' : '#64748b',
+                    pct === 50 ? '#fde047' : '#f8fafc',
+                    1.55,
+                    0.48
+                );
+                pctSprite.position.set(-5.65, yPos, 0.2);
+                chartScene3D.add(pctSprite);
+            });
+
+            // Bidang Batas 50% (Transparan Emas)
+            const plane50Geo = new THREE.PlaneGeometry(9.6, 2.2);
+            const plane50Mat = new THREE.MeshBasicMaterial({
+                color: 0xf59e0b,
+                transparent: true,
+                opacity: 0.12,
+                side: THREE.DoubleSide
+            });
+            const plane50 = new THREE.Mesh(plane50Geo, plane50Mat);
+            plane50.rotation.x = -Math.PI / 2;
+            plane50.position.set(0, 0, 0);
+            chartScene3D.add(plane50);
+
+            // Bangun Kurva Pita 3D (N = 0 s.d. 100)
+            const curvePoints = [];
+            for (let i = 0; i <= 100; i++) {
+                const prob = calculateTheoreticalProb(i);
+                const x = ((i / 100) - 0.5) * 9.2;
+                const y = ((prob / 100) - 0.5) * 4.4;
+                const z = Math.sin((i / 100) * Math.PI) * 0.45;
+                curvePoints.push(new THREE.Vector3(x, y, z));
+            }
+
+            const curve3D = new THREE.CatmullRomCurve3(curvePoints);
+            const tubeGeo = new THREE.TubeGeometry(curve3D, 100, 0.11, 14, false);
+            const tubeMat = new THREE.MeshStandardMaterial({
+                color: 0xe879f9,
+                emissive: 0xa21caf,
+                emissiveIntensity: 0.45,
+                roughness: 0.25,
+                metalness: 0.3
+            });
+            chartScene3D.add(new THREE.Mesh(tubeGeo, tubeMat));
+
+            // Dinding Tirai di Bawah Kurva 3D
+            const ribbonGeo = new THREE.BufferGeometry();
+            const vertices = [];
+            for (let i = 0; i < curvePoints.length - 1; i++) {
+                const p1 = curvePoints[i];
+                const p2 = curvePoints[i + 1];
+                const baseY = -2.2;
+                vertices.push(
+                    p1.x, baseY, p1.z,
+                    p2.x, baseY, p2.z,
+                    p1.x, p1.y, p1.z,
+                    p2.x, baseY, p2.z,
+                    p2.x, p2.y, p2.z,
+                    p1.x, p1.y, p1.z
+                );
+            }
+            ribbonGeo.setAttribute('position', new THREE.Float32BufferAttribute(vertices, 3));
+            ribbonGeo.computeVertexNormals();
+            const ribbonMat = new THREE.MeshStandardMaterial({
+                color: 0xd946ef,
+                transparent: true,
+                opacity: 0.24,
+                side: THREE.DoubleSide
+            });
+            chartScene3D.add(new THREE.Mesh(ribbonGeo, ribbonMat));
+
+            // Penanda Titik Patokan 23 Orang (Emas) + Label Persentase 50.7%
+            const p23 = curvePoints[23];
+            const prob23 = calculateTheoreticalProb(23).toFixed(1);
+            chartThresholdMarker = new THREE.Mesh(
+                new THREE.SphereGeometry(0.18, 16, 16),
+                new THREE.MeshStandardMaterial({ color: 0xfbbf24, emissive: 0xd97706, emissiveIntensity: 0.5 })
+            );
+            chartThresholdMarker.position.copy(p23);
+            chartScene3D.add(chartThresholdMarker);
+
+            const label23 = createChartTextSprite(
+                `23 Org: ${prob23}%`,
+                'rgba(69, 26, 3, 0.96)',
+                '#fbbf24',
+                '#fde047',
+                2.65,
+                0.68
+            );
+            label23.position.set(p23.x + 0.45, p23.y + 0.72, p23.z + 0.35);
+            chartScene3D.add(label23);
+
+            // Penanda Populasi Aktif (Bola Cyan + Pilar Vertikal + Label Persentase Live)
+            chartActiveMarker = new THREE.Mesh(
+                new THREE.SphereGeometry(0.24, 20, 20),
+                new THREE.MeshStandardMaterial({ color: 0x22d3ee, emissive: 0x0891b2, emissiveIntensity: 0.65 })
+            );
+            chartScene3D.add(chartActiveMarker);
+
+            chartActiveBeam = new THREE.Mesh(
+                new THREE.CylinderGeometry(0.035, 0.035, 1, 10),
+                new THREE.MeshBasicMaterial({ color: 0x22d3ee, transparent: true, opacity: 0.75 })
+            );
+            chartScene3D.add(chartActiveBeam);
+
+            chartActiveLabelSprite = createChartTextSprite(
+                `0 Org: 0.0%`,
+                'rgba(8, 51, 68, 0.96)',
+                '#22d3ee',
+                '#a5f3fc',
+                2.75,
+                0.7
+            );
+            chartScene3D.add(chartActiveLabelSprite);
+
+            // Kontrol Putar & Zoom Kamera Grafik 3D
+            const dom = chartRenderer3D.domElement;
+            dom.addEventListener('pointerdown', (e) => {
+                isDraggingChart3D = true;
+                prevChartPointer = { x: e.clientX, y: e.clientY };
+            });
+            window.addEventListener('pointerup', () => isDraggingChart3D = false);
+            window.addEventListener('pointermove', (e) => {
+                if (!isDraggingChart3D) return;
+                chartYaw -= (e.clientX - prevChartPointer.x) * 0.01;
+                chartPitch = Math.max(0.05, Math.min(1.15, chartPitch + (e.clientY - prevChartPointer.y) * 0.01));
+                prevChartPointer = { x: e.clientX, y: e.clientY };
+            });
+            dom.addEventListener('wheel', (e) => {
+                e.preventDefault();
+                zoomChart3D(e.deltaY * 0.008);
+            }, { passive: false });
+
+            isChart3DInitialized = true;
+            animateChart3D();
+        }
+
+        function animateChart3D() {
+            requestAnimationFrame(animateChart3D);
+            if (!chartRenderer3D || !chartScene3D || !chartCamera3D) return;
+
+            if (chartActiveMarker) {
+                const pulse = 1 + Math.sin(Date.now() * 0.006) * 0.14;
+                chartActiveMarker.scale.set(pulse, pulse, pulse);
+            }
+
+            chartCamera3D.position.x = chartDist * Math.sin(chartPitch) * Math.sin(chartYaw);
+            chartCamera3D.position.y = chartDist * Math.cos(chartPitch);
+            chartCamera3D.position.z = chartDist * Math.sin(chartPitch) * Math.cos(chartYaw);
+            chartCamera3D.lookAt(0, -0.1, 0);
+
+            chartRenderer3D.render(chartScene3D, chartCamera3D);
+        }
+
+        function renderParadoxChart(currentN, currentProb) {
+            if (!isChart3DInitialized) {
+                initChart3D();
+            }
+            if (!chartActiveMarker || !chartActiveBeam) return;
+
+            const clampedN = Math.max(0, Math.min(100, currentN));
+            const x = ((clampedN / 100) - 0.5) * 9.2;
+            const y = ((currentProb / 100) - 0.5) * 4.4;
+            const z = Math.sin((clampedN / 100) * Math.PI) * 0.45;
+
+            chartActiveMarker.position.set(x, y, z);
+
+            const baseY = -2.2;
+            const height = Math.max(0.05, y - baseY);
+            chartActiveBeam.scale.set(1, height, 1);
+            chartActiveBeam.position.set(x, baseY + height / 2, z);
+
+            // Perbarui label persentase real-time tepat di atas penunjuk aktif
+            if (chartActiveLabelSprite) {
+                chartScene3D.remove(chartActiveLabelSprite);
+                const labelText = `${clampedN} Org: ${currentProb.toFixed(1)}%`;
+                chartActiveLabelSprite = createChartTextSprite(
+                    labelText,
+                    'rgba(8, 51, 68, 0.97)',
+                    '#22d3ee',
+                    '#67e8f9',
+                    2.85,
+                    0.72
+                );
+                // Geser label sedikit ke kiri jika sudah mendekati sisi kanan kurva
+                const offsetX = clampedN > 68 ? -1.35 : 0.75;
+                const offsetY = y > 1.25 ? -0.72 : 0.72;
+                chartActiveLabelSprite.position.set(x + offsetX, y + offsetY, z + 0.35);
+                chartScene3D.add(chartActiveLabelSprite);
+            }
+        }
+
+        // --- 8. UNDUH FILE HTML MANDIRI ---
+        function downloadHTML() {
+            const htmlContent = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
+            const blob = new Blob([htmlContent], { type: 'text/html' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'simulasi_paradoks_ulang_tahun_atisya.html';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        }
+
+        window.addEventListener('resize', () => {
+            const n = roomPeople.length;
+            renderParadoxChart(n, calculateTheoreticalProb(n));
+            const chartStage = document.getElementById('paradox-chart');
+            if (chartStage && chartRenderer3D && chartCamera3D) {
+                chartCamera3D.aspect = chartStage.clientWidth / chartStage.clientHeight;
+                chartCamera3D.updateProjectionMatrix();
+                chartRenderer3D.setSize(chartStage.clientWidth, chartStage.clientHeight);
+            }
+            const stage = document.getElementById('three-stage');
+            if (stage && renderer3D && camera3D) {
+                camera3D.aspect = stage.clientWidth / stage.clientHeight;
+                camera3D.updateProjectionMatrix();
+                renderer3D.setSize(stage.clientWidth, stage.clientHeight);
+            }
+        });
+
+        // Auto-aktifkan audio & backsound saat simulasi dimuat atau pada sentuhan/klik pertama
+        ['pointerdown', 'keydown'].forEach(evt => {
+            window.addEventListener(evt, () => {
+                if (bgmEnabled || audioEnabled) {
+                    ensureAudio();
+                }
+            }, { once: true });
+        });
+
+        window.onload = function() {
+            init3DStage();
+            updateBGMButtonUI();
+            ensureAudio();
+            updateAllViews();
+        };
+    </script>
+
+</body></html>
